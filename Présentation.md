@@ -1,7 +1,7 @@
 # Présentation
-Le projet "punaises de lit" a pour objectifs
+Le projet "punaises de lit" a pour objectifs de :
 - recenser les problèmes d'infestation de punaises en France
-- mettre en relation des usagers avec des entreprises labellisées 
+- mettre en relation des usagers avec des entreprises labellisées  
 - informer sur les punaises de lit et les démarches pour traiter son logement
 - créer un observatoire des punaises de lit
 
