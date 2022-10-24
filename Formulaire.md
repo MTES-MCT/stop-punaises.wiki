@@ -111,7 +111,8 @@ Niveau d'infestation | Description | Critères
 3 - Elevée | - Présence de traces laissées par l'insecte (piqûres, excréments, insectes morts, œufs, mues…) - Insectes visibles à l'œil nu | Traces + insectes
 4 - Très élevée | - Présence de traces laissées par l'insecte (piqûres, excréments, insectes morts, œufs, mues…) - Insectes visibles à l'oeil nu - Plusieurs logements concernés | Traces + insectes + localisation
 
-_Exemple : un usager indique avoir des piqures (critère : traces) + des oeufs de punaises visibles en cherchant bien (critère : recherche insecte) -> Il est alors à un niveau d'infestation 2 - Moyenne_
+_Exemple : un usager indique avoir des piqures (critère : traces) + des œufs de punaises visibles en cherchant bien (critère : recherche insecte) -> Il est alors à un niveau d'infestation 2 - Moyenne_
+La correspondance question / critère est visible [dans ce tableau](https://docs.google.com/spreadsheets/d/1muH7UN0useZFS3ssCH5b89dFRLZUsy24qf6grAeFpg0/edit#gid=0).
 
 ### Ecran 12 : validation du choix usager
 En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le message adapté.     
