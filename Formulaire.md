@@ -114,7 +114,25 @@ Niveau d'infestation | Description | Critères
 _Exemple : un usager indique avoir des piqures (critère : traces) + des oeufs de punaises visibles en cherchant bien (critère : recherche insecte) -> Il est alors à un niveau d'infestation 2 - Moyenne_
 
 ### Ecran 12 : validation du choix usager
-Si l'usager clique sur le bouton de prise en charge pro, on affiche cet écran.     
-Un message d'explication est affiché afin d'expliquer la suite + un bouton de validation.    
+En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le message adapté.     
+Un message d'explication est affiché afin d'expliquer la suite + un bouton de validation.     
+L'usager peut encore revenir en arrière.  
+
+### Ecran 13 : message de confirmation
+En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le message de confirmation adapté.     
+
+### Conséquences
+- Si prise en charge pro : 
+     - Message de confirmation
+     - Envoi email de confirmation
+     - Bouton retour à l'accueil
+- Si auto-traitement : 
+     - Message de confirmation
+     - Envoi email explicatif avec protocole en PJ
+     - Bouton retour à l'accueil
+
+Dans les 2 cas : 
+- Signalement enregistré et affiché dans le BO
+
 
 ## 2. User flow territoire en attente
