@@ -93,11 +93,15 @@ Certaines questions ne sont affichées que si l'on répond "oui" à la question 
 Après soumission du formulaire et en fonction des réponses au formulaire, une recommandation personnalisée est affichée. Elle contient : 
 - Le niveau d'infestation estimé
 - Une recommandation de protocole
+     - Si niveau 0 à 1 : on indique que l'auto-traitement peut fonctionner
+     - Si niveau 2 à 4 : on recommande fortement l'appel à une entreprise professionnelle
 - Des boutons d'action
+     - Bouton prise en charge pro
+     - Bouton auto-traitement
 
 #### Calcul du niveau d'infestation
 Il existe 4 niveau d'infestation.     
-Chaque niveau correspond à l'addition d'un ou plusieurs critères, détaillé dans le tableau ci-dessous.
+Chaque niveau correspond à l'addition d'un ou plusieurs critères, détaillé dans le tableau ci-dessous.     
 
 Niveau d'infestation | Description | Critères
 :-- | :-- | :--:
@@ -108,5 +112,9 @@ Niveau d'infestation | Description | Critères
 4 - Très élevée | - Présence de traces laissées par l'insecte (piqûres, excréments, insectes morts, œufs, mues…) - Insectes visibles à l'oeil nu - Plusieurs logements concernés | Traces + insectes + localisation
 
 _Exemple : un usager indique avoir des piqures (critère : traces) + des oeufs de punaises visibles en cherchant bien (critère : recherche insecte) -> Il est alors à un niveau d'infestation 2 - Moyenne_
+
+### Ecran 12 : validation du choix usager
+Si l'usager clique sur le bouton de prise en charge pro, on affiche cet écran.     
+Un message d'explication est affiché afin d'expliquer la suite + un bouton de validation.    
 
 ## 2. User flow territoire en attente
