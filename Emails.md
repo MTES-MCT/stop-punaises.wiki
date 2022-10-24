@@ -26,5 +26,5 @@ Le tableau ci-dessous liste les emails générés par la plateforme et l'action 
 
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
-| **Nouveau signalement** | Nouveau signalement déposé depuis le formulaire FO | /
+| **Nouveau signalement** | Nouveau signalement déposé depuis le formulaire FO | Une entreprise reçoit uniquement les signalements FO sur ses territoires d'intervention
 
