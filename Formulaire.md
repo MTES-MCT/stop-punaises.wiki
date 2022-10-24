@@ -122,17 +122,46 @@ L'usager peut encore revenir en arrière.
 En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le message de confirmation adapté.     
 
 ### Conséquences
-- Si prise en charge pro : 
-     - Message de confirmation
-     - Envoi email de confirmation
-     - Bouton retour à l'accueil
-- Si auto-traitement : 
-     - Message de confirmation
-     - Envoi email explicatif avec protocole en PJ
-     - Bouton retour à l'accueil
 
 Dans les 2 cas : 
-- Signalement enregistré et affiché dans le BO
+- Signalement enregistré et affiché dans le BO pour les admin & entreprises du territoire
+- Affichage d'une page de confirmation avec Bouton retour à l'accueil
+
+Si prise en charge pro : 
+- Envoi email de confirmation
+- Dans le BO, signalement avec statut "nouveau"
+
+Si auto-traitement : 
+- Envoi email explicatif avec protocole en PJ
+- Dans le BO, signalement type "auto-traitement"
+
 
 
 ## 2. User flow territoire en attente
+- Toutes les questions sont obligatoires, sauf mention contraire
+- On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
+- Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
+- Il est possible pour l'usager de revenir en arrière grâce à un lien "retour" en bas de page
+
+### Ecran 1 : coordonnées
+Message d'info pour expliquer que Stop punaises non dispo sur le territoire.     
+On propose à l'usager de renseigner ses coordonnées pour recevoir le protocole par email.
+
+| Question | Type | Commentaire
+| :--- | :---: | :---
+| Nom | Champ texte | /
+| Prénom | Champ texte | /
+| Adresse email | champ texte | vérification format email
+
+### Ecran 2 : validation du choix usager  
+Un message d'explication est affiché afin d'expliquer la suite + un bouton de validation.     
+L'usager peut encore revenir en arrière.  
+
+### Ecran 3 : message de confirmation
+Message de confirmation d'envoi des instructions
+
+#### Conséquences
+- Signalement enregistré et affiché dans le BO pour les admin uniquement
+- Signalement enregistré type "hors périmètre"
+- Affichage d'une page de confirmation avec Bouton retour à l'accueil
+- Envoi d'un email avec protocole auto traitement + préparation logement en PJ + numéro info logement indigne
