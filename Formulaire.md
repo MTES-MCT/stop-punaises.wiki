@@ -7,7 +7,7 @@ L'usager saisit son code postal sur la homepage.
 Si le code postal est dans un territoire ouvert -> voir user flow 1     
 Si le code postal est dans un territoire non ouvert -> voir user flow 2
 
-## 1. User flow territoire ouvert
+## 1️⃣ User flow territoire ouvert
 - Toutes les questions sont obligatoires, sauf mention contraire
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
@@ -138,7 +138,7 @@ Si auto-traitement :
 
 -----
 
-## 2. User flow territoire non ouvert
+## 2️⃣ User flow territoire non ouvert
 - Toutes les questions sont obligatoires, sauf mention contraire
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
