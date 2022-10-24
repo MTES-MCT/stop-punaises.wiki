@@ -4,7 +4,7 @@ Les usagers dispose d'un formulaire pour déposer un signalement concernant une 
 Les signalements sont ensuite affichés sur le back-office et pourront être traités par les entreprises (contact de l'usager, envoi d'un devis, etc.).
 
 L'usager saisit son code postal sur la homepage.     
-Si le code postal est dans un territoire ouvert -> [voir user flow 1](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire/_edit#1%EF%B8%8F%E2%83%A3-user-flow-territoire-ouvert)         
+Si le code postal est dans un territoire ouvert -> [voir user flow 1](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire#1%EF%B8%8F%E2%83%A3-user-flow-territoire-ouvert)         
 Si le code postal est dans un territoire non ouvert -> [voir user flow 2](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire#2%EF%B8%8F%E2%83%A3-user-flow-territoire-non-ouvert)
 
 ## 1️⃣ User flow territoire ouvert
