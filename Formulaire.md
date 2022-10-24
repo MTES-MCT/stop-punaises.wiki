@@ -135,9 +135,9 @@ Si auto-traitement :
 - Envoi email explicatif avec protocole en PJ
 - Dans le BO, signalement type "auto-traitement"
 
+-----
 
-
-## 2. User flow territoire en attente
+## 2. User flow territoire non ouvert
 - Toutes les questions sont obligatoires, sauf mention contraire
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
