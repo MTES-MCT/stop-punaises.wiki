@@ -127,16 +127,17 @@ En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le
 ### Conséquences
 
 Dans les 2 cas : 
-- Signalement enregistré et affiché dans le BO pour les admin & entreprises du territoire
+- Signalement enregistré et affiché dans le BO pour les admin
 - Affichage d'une page de confirmation avec Bouton retour à l'accueil
 
 Si prise en charge pro : 
 - Envoi email de confirmation
 - Dans le BO, signalement avec statut "nouveau"
+- Signalement enregistré dans le BO pour les entreprises : on affiche uniquement le CP de l'usager et on masque le reste des coordonnées
 
 Si auto-traitement : 
 - Envoi email explicatif avec protocole en PJ
-- Dans le BO, signalement type "auto-traitement"
+- Dans le BO, signalement type "auto-traitement" (admin only)
 
 -----
 
