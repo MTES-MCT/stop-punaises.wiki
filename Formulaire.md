@@ -13,6 +13,8 @@ Si le code postal est dans un territoire non ouvert -> [voir user flow 2](https:
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
 - Il est possible pour l'usager de revenir en arrière grâce à un lien "retour" en bas de page
 
+Voir [la maquette](https://xd.adobe.com/view/103ca18f-a36a-4e42-820a-831a2f5a67d1-456f/)
+
 ### Ecran 1 : avant-propos 
 L'usager est informé de l'objectif du formulaire    
 Une estimation du temps pour compléter est donnée à titre indicatif.
@@ -143,6 +145,8 @@ Si auto-traitement :
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
 - Il est possible pour l'usager de revenir en arrière grâce à un lien "retour" en bas de page
+
+Voir [la maquette](https://xd.adobe.com/view/1303319c-92e2-44dd-963c-e7520e5682ef-4650/)
 
 ### Ecran 1 : coordonnées
 Message d'info pour expliquer que Stop punaises non dispo sur le territoire.     
