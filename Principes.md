@@ -29,15 +29,16 @@ Chaque élément a un ID unique.
 
 ### Signalements
 Les signalements peuvent être de 4 types : 
-- usager* : les signalements déposés par l'usager via le formulaire front
+- usager : les signalements déposés par l'usager via le formulaire front
 - auto-traitement : les signalements déposés par les usagers qui optent pour l'option "auto-traitement à domicile" -> uniquement visibles par les admin
 - historique : les signalements créés par les entreprises dans le BO
 - hors périmètre : les signalements déposés par des usagers sur des territoires pas encore ouverts -> uniquement visibles par les admin
 
-*Un statut pour les signalements usager à traiter :
+Un statut pour les signalements usager à traiter :
 - nouveau
 - en cours
-- fermé
+- traité
+- terminé
 
 # Ressources
 [Voir la maquette du BO 🔗 ](https://xd.adobe.com/view/e8dc7a51-ae64-49a3-bda8-9ea816c79fe5-bd8f/screen/84cf06be-110d-4962-9f3a-a3eadd512eb1)   
