@@ -9,7 +9,8 @@
 * [Emails](/MTES-MCT/stop-punaises/wiki/Emails)
 
 ### FO - Usagers
-* [Formulaire](/MTES-MCT/stop-punaises/wiki/Formulaire)
+* [Déposer un signalement](/MTES-MCT/stop-punaises/wiki/Formulaire)
+* [Signalement hors périmètre](https://github.com/MTES-MCT/stop-punaises/wiki/Signalement-hors-perimetre)
 
 ### BO - Entreprises & institutions
 * [Connexion et activation](/MTES-MCT/stop-punaises/wiki/Connexion-et-activation)
