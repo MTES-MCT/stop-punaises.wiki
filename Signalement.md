@@ -27,11 +27,40 @@ Aucune action n'est disponible sur ces signalements depuis le BO, ils servent un
 
 ## 2. Prise en charge
 
-### 2. a. Prise de contact usager
+Prérequis entreprise : 
+- Avoir un compte entreprise actif sur la plateforme
+- Avoir le territoire du signalement dans ses territoires d'intervention
 
-### 2. b. Envoi d'un devis
+### 2. a. Contacter l'usager
+
+**User flow**
+1. Accès au nouveau signalement
+3. Clic sur "contacter l'usager"
+4. Saisie du message (10 caractère minimum)
+5. Clic sur "envoyer"
+
+**Conséquences**
+- Le statut du signalement passe à "en cours"
+- Un email est envoyé à l'usager
+⚠️ A DEFINIR : conséquences pour les autres entreprises
+
+### 2. b. Envoi d'une estimation
 
 ### 2. c. Refus d'un signalement
+
+**User flow**
+1. Accès au nouveau signalement
+3. Clic sur "refus du signalement"
+4. Saisie du commentaire (raison du refus)
+5. Clic sur "valider"
+
+**Conséquences**
+- Si d'autres entreprises dispo : 
+    - ⚠️ à définir
+
+- Si plus d'entreprises dispo : 
+    - Email envoyé à l'usager pour le prévenir et lui proposer l'auto-traitement
+    - Statut du signalement passe à "en cours" en attendant la réponse usager (cf. partie 5)
 
 ## 3. Devis
 
