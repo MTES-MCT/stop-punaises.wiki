@@ -13,7 +13,7 @@ Il peut désormais être pris en charge par les entreprises : les actions décri
 ### 1. b. Choix auto-traitement
 L'usager choisit l'option "auto-traitement".     
 Une fois le signalement validé, il est enregistré est visible dans le BO par les admin uniquement.     
-Le signalement est de type **usager** et a le statut _nouveau_.   
+Le signalement est de type **auto-traitement**.   
 
 ### 1. c. Signalement hors périmètre
 L'usager veut saisir un signalement pour un territoire qui n'est pas encore ouvert.     
