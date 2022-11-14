@@ -1,12 +1,19 @@
 # Le parcours d'un signalement
 
 ## 1. Dépôt
-L'usager complète le [formulaire](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire) sur le front office.
+L'usager complète le [formulaire](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire) sur le front office.     
 En fonction des informations saisies et des choix de l'usager, 3 scénarios sont possibles.
 
 ### 1. a. Signalement usager
+L'usager choisit l'option "mise en relation avec un professionnel".     
+Une fois le signalement validé, il est enregistré est visible dans le BO par les entreprises du territoire concerné et les admin.     
+Le signalement est de type **usager** et a le statut _nouveau_.   
+Il peut désormais être pris en charge par les entreprises : les actions décrites à la [partie 2](#2-prise-en-charge) sont dispo.
 
 ### 1. b. Choix auto-traitement
+L'usager choisit l'option "auto-traitement".     
+Une fois le signalement validé, il est enregistré est visible dans le BO par les admin uniquement.     
+Le signalement est de type **usager** et a le statut _nouveau_.   
 
 ### 1. c. Signalement hors périmètre
 L'usager veut saisir un signalement pour un territoire qui n'est pas encore ouvert.     
