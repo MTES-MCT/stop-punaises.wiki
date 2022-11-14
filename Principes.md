@@ -34,7 +34,7 @@ Ils sont visibles par les entreprises intervenant sur le territoire du signaleme
 Infos du signalement : 
 - ID
 - Date de création 
-- Statut (nouveau / en cours / terminé)
+- Statut (nouveau / en cours / terminé / refusé)
 - Un niveau d'infestation estimé
 - Un statut d'infestation (résolue ou non)
 - Les infos de l'intervention
