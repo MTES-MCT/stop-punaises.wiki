@@ -86,7 +86,7 @@ Actions possibles :
 - Editer
 - Supprimer
 
-### Les signalements hors périmètres
+### Les signalements hors périmètre
 Il s'agit des signalements déposés par des usagers sur des territoires pas encore ouverts.     
 Ils sont uniquement visibles par les admin et sont dans une liste à part.
 
