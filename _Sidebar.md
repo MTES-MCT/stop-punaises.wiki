@@ -5,6 +5,7 @@
 
 ## 🖥 Plateforme
 * [Principes](/MTES-MCT/stop-punaises/wiki/Principes)
+* [Parcours du signalement](/MTES-MCT/stop-punaises/wiki/Signalement)
 * [Emails](/MTES-MCT/stop-punaises/wiki/Emails)
 
 ### FO - Usagers
