@@ -1,5 +1,8 @@
 # Le parcours d'un signalement
 
+![Flow punaises - Parcours du signalement et évolution du statut](https://user-images.githubusercontent.com/97226289/201776518-c66e37ac-0e41-43cd-b28f-bb8857295dea.jpg)
+
+
 ## 1. Dépôt
 L'usager complète le [formulaire](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire) sur le front office.     
 En fonction des informations saisies et des choix de l'usager, 3 scénarios sont possibles.
