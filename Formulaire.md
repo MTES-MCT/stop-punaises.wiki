@@ -1,13 +1,15 @@
-# Formulaire usager
+
+# Déposer un signalement - usager
 
 Les usagers dispose d'un formulaire pour déposer un signalement concernant une infestation de punaise.
 Les signalements sont ensuite affichés sur le back-office et pourront être traités par les entreprises (contact de l'usager, envoi d'un devis, etc.).
 
 L'usager saisit son code postal sur la homepage.     
-Si le code postal est dans un territoire ouvert -> [voir user flow 1](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire#1%EF%B8%8F%E2%83%A3-user-flow-territoire-ouvert)         
-Si le code postal est dans un territoire non ouvert -> [voir user flow 2](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire#2%EF%B8%8F%E2%83%A3-user-flow-territoire-non-ouvert)
 
-## 1️⃣ User flow territoire ouvert
+*NB : Si le code postal est dans un territoire non ouvert -> [voir le parcours dédié](https://github.com/MTES-MCT/stop-punaises/wiki/Signalement-hors-perimetre)*         
+
+
+## User flow 
 - Toutes les questions sont obligatoires, sauf mention contraire
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
@@ -127,47 +129,16 @@ En fonction de son choix (prise en charge pro ou auto-traitement), on affiche le
 ### Conséquences
 
 Dans les 2 cas : 
-- Signalement enregistré et affiché dans le BO pour les admin
+- Signalement enregistré et affiché dans le listing des signalements pour les admin
 - Affichage d'une page de confirmation avec Bouton retour à l'accueil
 
 Si prise en charge pro : 
 - Envoi email de confirmation
-- Dans le BO, signalement avec statut "nouveau"
+- Dans le BO, signalement enregistré avec statut "nouveau"
 - Signalement enregistré dans le BO pour les entreprises : on affiche uniquement le CP de l'usager et on masque le reste des coordonnées
 
 Si auto-traitement : 
 - Envoi email explicatif avec protocole en PJ
-- Dans le BO, signalement type "auto-traitement" (admin only)
-
------
-
-## 2️⃣ User flow territoire non ouvert
-- Toutes les questions sont obligatoires, sauf mention contraire
-- On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
-- Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
-- Il est possible pour l'usager de revenir en arrière grâce à un lien "retour" en bas de page
-
-Voir [la maquette](https://xd.adobe.com/view/1303319c-92e2-44dd-963c-e7520e5682ef-4650/)
-
-### Ecran 1 : coordonnées
-Message d'info pour expliquer que Stop punaises non dispo sur le territoire.     
-On propose à l'usager de renseigner ses coordonnées pour recevoir le protocole par email.
-
-| Question | Type | Commentaire
-| :--- | :---: | :---
-| Nom | Champ texte | /
-| Prénom | Champ texte | /
-| Adresse email | champ texte | vérification format email
-
-### Ecran 2 : validation du choix usager  
-Un message d'explication est affiché afin d'expliquer la suite + un bouton de validation.     
-L'usager peut encore revenir en arrière.  
-
-### Ecran 3 : message de confirmation
-Message de confirmation d'envoi des instructions
-
-#### Conséquences
-- Signalement enregistré et affiché dans le BO pour les admin dans le listing hors périmètre
-- Signalement enregistré type "hors périmètre"
-- Affichage d'une page de confirmation avec Bouton retour à l'accueil
-- Envoi d'un email avec protocole auto traitement + préparation logement en PJ + numéro info logement indigne
+- Dans le BO, signalement enregistré avec 
+    - le statut "en cours"
+    - type "auto-traitement" 
