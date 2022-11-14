@@ -167,7 +167,7 @@ L'usager peut encore revenir en arrière.
 Message de confirmation d'envoi des instructions
 
 #### Conséquences
-- Signalement enregistré et affiché dans le BO pour les admin uniquement
+- Signalement enregistré et affiché dans le BO pour les admin dans le listing hors périmètre
 - Signalement enregistré type "hors périmètre"
 - Affichage d'une page de confirmation avec Bouton retour à l'accueil
 - Envoi d'un email avec protocole auto traitement + préparation logement en PJ + numéro info logement indigne
