@@ -22,6 +22,7 @@ Après le dépôt de signalement sur la plateforme, différents emails sont envo
 | **Nouveau message** | Une entreprise contacte l'usager | Lien vers page de suivi usager
 | **Suivi post-traitement** | 30 jours après que le signalement a été marqué comme "terminé" | Lien vers page de suivi usager
 | **Suivi auto-traitement** | 45 jours après envoi de l'auto-traitement | Lien vers page de suivi usager
+| **Devis validé** | L'usager accepte le devis d'une entreprise | PJ avec la préparation du domicile
 
 
 ## Emails pour les entreprises
