@@ -155,7 +155,8 @@ L'email est envoyé 30 jours après que le signalement a été marqué comme tra
 - Message d'info affiché sur la page de suivi
 - Le signalement passe en statut "fermé" sur le BO pour l'entreprise intervenante
 - Le signalement passe en statut "fermé" sur le BO pour l'admin
-- Le motif de la fermeture est "infestation résolue"
+- Le motif de la fermeture est "problème résolu"
+- L'infestation est marquée comme résolue
 
 ### 5. b. Les signalements de type *auto-traitement*
 L'email est envoyé 45 jours après l'envoi de protocole par email.
