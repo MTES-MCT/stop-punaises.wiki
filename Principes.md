@@ -34,7 +34,7 @@ Ils sont visibles par les entreprises intervenant sur le territoire du signaleme
 Infos du signalement : 
 - ID
 - Date de création 
-- Statut (nouveau / en cours / terminé / refusé)
+- Statut (nouveau / en cours / traité / fermé / refusé)
 - Un niveau d'infestation estimé
 - Un statut d'infestation (résolue ou non)
 - Les infos de l'intervention
@@ -55,7 +55,7 @@ Ils sont uniquement visibles par les admin.
 Infos du signalement : 
 - ID
 - Date de création 
-- Statut (en cours / terminé)
+- Statut (en cours / fermé)
 - Un niveau d'infestation estimé
 - Un statut d'infestation (résolue ou non)
 - Les infos de l'intervention
@@ -75,7 +75,7 @@ Ils sont dans une liste à part.
 Infos du signalement : 
 - ID
 - Date de création 
-- Le statut terminé
+- Le statut fermé
 - Un niveau d'infestation estimé
 - Les infos de l'intervention
 - Coordonnées de l'usager
