@@ -1,7 +1,6 @@
 # Le parcours d'un signalement
 
-![image](https://user-images.githubusercontent.com/97226289/201920806-caf18caf-71ec-42a0-b17c-6287264ce668.png)
-
+![image](https://user-images.githubusercontent.com/97226289/201948870-78316c9d-14e7-46c5-8bff-5f5974a8bd08.png)
 
 ## 1. Dépôt
 L'usager complète le [formulaire](https://github.com/MTES-MCT/stop-punaises/wiki/Formulaire) sur le front office.     
@@ -109,7 +108,7 @@ Une fois l'estimation envoyée, l'usager peut l'accepter ou la refuser depuis sa
 
 ### 3. b. Refuser une estimation
 **User flow**
-1. Accès à la page de suivi dans l'email
+1. Accès à la page de suivi via le bouton dans l'email
 2. Clic sur "refuser l'estimation"
 3. Clic sur "valider"
 
@@ -147,8 +146,77 @@ Après un délai, un email de feedback est envoyé aux usagers pour s'assurer qu
 ### 5. a. Les signalement de type *à traiter*
 L'email est envoyé 30 jours après que le signalement a été marqué comme traité par l'entreprise intervenante.
 
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "L'infestation est résolue" 
+3. Clic sur "valider"
+
+**Conséquences**
+- Message d'info affiché sur la page de suivi
+- Le signalement passe en statut "fermé" sur le BO pour l'entreprise intervenante
+- Le signalement passe en statut "fermé" sur le BO pour l'admin
+- Le motif de la fermeture est "infestation résolue"
+
 ### 5. b. Les signalements de type *auto-traitement*
 L'email est envoyé 45 jours après l'envoi de protocole par email.
 
-#### Basculer un signalement en *à traiter*
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "L'infestation est résolue" 
+3. Clic sur "valider"
 
+**Conséquences**
+- Message d'info affiché sur la page de suivi
+- Le signalement passe en statut "fermé" sur le BO pour l'admin avec le motif "problème résolu"
+- L'infestation est marquée comme résolue
+
+
+## 6. Infestations non résolues
+Il peut arriver que, malgré les interventions, le problème de punaise persiste.
+L'usager peut l'indiquer via l'email de feedback est envoyé aux usagers après une période.
+
+### 6. a. Les signalement de type *à traiter*
+L'email est envoyé 30 jours après que le signalement a été marqué comme traité par l'entreprise intervenante.
+
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "J'ai encore un problème de punaise" 
+3. Clic sur "valider"
+
+**Conséquences**
+- Message d'info sur la page de suivi avec choix : 
+    - remise en relation avec entreprises
+    - auto-traitement 
+    - arrêt de la procédure
+
+Si choix remise en relation : 
+- Le signalement passe en "nouveau" pour les entreprises qui peuvent à nouveau envoyer des estimations / prendre contact
+
+Si choix auto-traitement : 
+- Le signalement change de type pour l'admin et passe en "auto-traitement" avec un statut "en cours" 
+- Le signalement passe en statut "fermé" pour l'entreprise intervenante avec le motif "arrêt usager"
+- L'infestation est notée comme non résolue
+
+Si choix arrêt de la procédure : 
+- Le signalement passe en statut "fermé" pour l'entreprise intervenante & l'admin avec le motif "arrêt usager"
+- L'infestation est notée comme non résolue
+
+### 6. b. Les signalements de type *auto-traitement*
+L'email est envoyé 45 jours après l'envoi de protocole par email.
+
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "J'ai encore un problème de punaise" 
+3. Clic sur "valider"
+
+**Conséquences**
+- Message d'info sur la page de suivi avec choix : 
+    - mise en relation avec entreprises
+    - arrêt de la procédure
+
+Si choix mise en relation : 
+- Le signalement passe en "nouveau" pour les entreprises qui peuvent envoyer des estimations / prendre contact
+
+Si choix arrêt de la procédure : 
+- Le signalement passe en statut "fermé" pour l'admin avec le motif "arrêt usager"
+- L'infestation est notée comme non résolue
