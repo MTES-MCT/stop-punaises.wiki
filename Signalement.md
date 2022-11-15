@@ -1,6 +1,6 @@
 # Le parcours d'un signalement
 
-![Flow punaises - Parcours du signalement et évolution du statut](https://user-images.githubusercontent.com/97226289/201776518-c66e37ac-0e41-43cd-b28f-bb8857295dea.jpg)
+![image](https://user-images.githubusercontent.com/97226289/201920806-caf18caf-71ec-42a0-b17c-6287264ce668.png)
 
 
 ## 1. Dépôt
@@ -41,40 +41,114 @@ Prérequis entreprise :
 
 **Conséquences**
 - Le statut du signalement passe à "en cours"
-- Un email est envoyé à l'usager
-⚠️ A DEFINIR : conséquences pour les autres entreprises
+- Un email est envoyé à l'usager avec un lien vers page de suivi
+- Le message est affiché sur la page de suivi usager
+- Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
+- Une info "usager contacté" est affiché pour les admin
 
 ### 2. b. Envoi d'une estimation
+
+**User flow**
+1. Accès au nouveau signalement
+3. Clic sur "envoyer une estimation"
+4. Saisie du formulaire (tarif estimé + raison refus)
+5. Clic sur "valider"
+
+**Conséquences**
+- Le statut du signalement passe à "en cours"
+- Un email est envoyé à l'usager avec un lien vers page de suivi
+- L'estimation est affichée sur la page de suivi usager
+- Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
+- Une info "estimation envoyée" est affichée pour les admin
+
 
 ### 2. c. Refus d'un signalement
 
 **User flow**
 1. Accès au nouveau signalement
-3. Clic sur "refus du signalement"
-4. Saisie du commentaire (raison du refus)
-5. Clic sur "valider"
+2. Clic sur "refus du signalement"
+3. Saisie du commentaire (raison du refus)
+4. Clic sur "valider"
 
 **Conséquences**
 - Si d'autres entreprises dispo : 
-    - ⚠️ à définir
+    - Pour l'entreprise : le signalement passe à "refusé" et est toujours visible dans le listing
+    - Le statut du signalement ne bouge pas pour les autres entreprises et l'admin
 
 - Si plus d'entreprises dispo : 
     - Email envoyé à l'usager pour le prévenir et lui proposer l'auto-traitement
-    - Statut du signalement passe à "en cours" en attendant la réponse usager (cf. partie 5)
+    - Pour l'admin : statut du signalement passe à "en cours" en attendant la réponse usager (cf. partie 5)
+    - Pour l'entreprise : le signalement passe à "refusé" et est toujours visible dans le listing
 
-## 3. Devis
+## 3. Estimation
+Une fois l'estimation envoyée, l'usager peut l'accepter ou la refuser depuis sa page de suivi.
 
-### 3. a. Accepter un devis
+### 3. a. Accepter une estimation
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "accepter l'estimation"
+3. Clic sur "valider"
 
-### 3. b. Refuser les devis
+**Conséquences**
+- Dans tous les cas : 
+    - Affichage d'un message de confirmation sur la page de suivi
+    - Envoi d'un email de confirmation à l'usager
+    - Envoi d'un email de confirmation à l'entreprise
+
+- Pour l'entreprise dont l'estimation a été accepté : 
+    - Le signalement reste en cours
+    - Les info de l'usager sont affichées
+    - Une info "estimation acceptée" est ajoutée sur le listing des signalements à traiter de l'entreprise
+
+- Pour les entreprises qui avaient des estimations ou message en cours : 
+    - Envoi d'un email de à l'entreprise pour les informer qu'une autre entreprise a été choisie
+    - Le signalement est bloqué pour les autres entreprises du territoire, il passe en statut "fermé" avec un motif "choix d'une autre entreprise" pour elles
+
+- Pour l'admin : 
+    - Une info "estimation acceptée" est ajoutée sur le listing des signalements
+
+### 3. b. Refuser une estimation
+**User flow**
+1. Accès à la page de suivi dans l'email
+2. Clic sur "refuser l'estimation"
+3. Clic sur "valider"
+
+**Conséquences**
+- Dans tous les cas : 
+    - Affichage d'un message de confirmation sur la page de suivi usager
+    - Envoi d'un email de refus à l'entreprise
+    - Signalement "fermé" pour l'entreprise concernée avec le motif "estimation refusée"
+
+- Si des entreprises sont encore dispo : 
+    - Affichage d'un message d'info sur la page de suivi usager
+
+- Si plus d'entreprise dispo ou dernière estimation : 
+    - Affichage d'un message d'avertissement sur la page de suivi
+    - Envoi d'un email "plus d'estimation dispo" à l'usager proposant l'auto-traitement ou l'arrêt de la procédure
+    - Signalement "en cours" pour les admin, en attendant la réponse de l'usager
+    - Signalement "fermé" pour les entreprises avec le motif "estimations refusées"
 
 ## 4. Marquer le signalement comme traité
+Une fois l'estimation acceptée et l'intervention faite, l'entreprise en charge de traiter le signalement peut marquer son signalement comme traité. Elle indique ainsi que son intervention est faite.
+
+**User flow**
+1. Accès au signalement
+3. Clic sur "marquer comme traité"
+4. Saisie des infos du formulaire d'intervention
+5. Clic sur "valider"
+
+**Conséquences**
+- Le signalement passe en statut "traité" pour l'entreprise et l'admin
+- Un success message est affiché
 
 ## 5. Terminer le signalement
+Après un délai, un email de feedback est envoyé aux usagers pour s'assurer qu'ils n'ont plus de problème de punaises dans leur domicile.
 
 ### 5. a. Les signalement de type *à traiter*
+L'email est envoyé 30 jours après que le signalement a été marqué comme traité par l'entreprise intervenante.
 
 ### 5. b. Les signalements de type *auto-traitement*
+L'email est envoyé 45 jours après l'envoi de protocole par email.
 
 #### Basculer un signalement en *à traiter*
 
