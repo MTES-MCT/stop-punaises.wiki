@@ -11,9 +11,12 @@
 ### FO - Usagers
 * [Déposer un signalement](/MTES-MCT/stop-punaises/wiki/Formulaire)
 * [Signalement hors périmètre](https://github.com/MTES-MCT/stop-punaises/wiki/Signalement-hors-perimetre)
+* [Page de suivi](/MTES-MCT/stop-punaises/wiki/Page-de-suivi)
 
 ### BO - Entreprises & institutions
 * [Connexion et activation](/MTES-MCT/stop-punaises/wiki/Connexion-et-activation)
-* [Gestion des signalements](/MTES-MCT/stop-punaises/wiki/Gestion-des-signalements-BO)
+* [Listes de signalements](/MTES-MCT/stop-punaises/wiki/listes-de-signalements)
+* [Créer un signalement](/MTES-MCT/stop-punaises/wiki/creation-signalement)
+* [Fiche signalement](/MTES-MCT/stop-punaises/wiki/Fiche-signalement)
 * [Gestion des entreprises](/MTES-MCT/stop-punaises/wiki/Gestion-des-entreprises)
 * [Gestion des fiches employés](/MTES-MCT/stop-punaises/wiki/Gestion-des-fiches-employes)
