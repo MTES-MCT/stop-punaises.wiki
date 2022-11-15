@@ -16,13 +16,13 @@ Après le dépôt de signalement sur la plateforme, différents emails sont envo
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
 | **Accusé réception** | Dépôt du signalement après le choix "prise en charge pro" par l'usager | / |
-| **Envoi protocole auto-traitement** | Dépôt du signalement après le choix "auto-traitement" par l'usager | L'email contient un PDF en PJ (auto-traitement) |
+| **Envoi protocole auto-traitement** | Dépôt du signalement après le choix "auto-traitement" par l'usager | Lien vers page de suivi usager |
 | **Signalement hors périmètre** | Dépôt d'un signalement hors périmètre (territoire non ouvert) | Même email que pour l'auto-traitement
 | **Nouveau devis** | Une entreprise envoie un devis | Lien vers page de suivi usager
 | **Nouveau message** | Une entreprise contacte l'usager | Lien vers page de suivi usager
 | **Suivi post-traitement** | 30 jours après que le signalement a été marqué comme "terminé" | Lien vers page de suivi usager
 | **Suivi auto-traitement** | 45 jours après envoi de l'auto-traitement | Lien vers page de suivi usager
-| **Devis validé** | L'usager accepte le devis d'une entreprise | PJ avec la préparation du domicile
+| **Devis validé** | L'usager accepte le devis d'une entreprise | Lien vers page de suivi usager
 
 
 ## Emails pour les entreprises
