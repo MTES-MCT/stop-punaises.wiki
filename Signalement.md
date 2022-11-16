@@ -43,7 +43,7 @@ Prérequis entreprise :
 - Un email est envoyé à l'usager avec un lien vers page de suivi
 - Le message est affiché sur la page de suivi usager
 - Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
-- Une info "usager contacté" est affiché pour les admin
+- Une info "usager contacté" est affiché pour l'entreprise intervenante et les admin
 
 ### 2. b. Envoi d'une estimation
 
@@ -58,7 +58,7 @@ Prérequis entreprise :
 - Un email est envoyé à l'usager avec un lien vers page de suivi
 - L'estimation est affichée sur la page de suivi usager
 - Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
-- Une info "estimation envoyée" est affichée pour les admin
+- Une info "estimation envoyée" est affichée pour l'entreprise intervenante et les admin
 
 
 ### 2. c. Refus d'un signalement
