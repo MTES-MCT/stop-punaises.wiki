@@ -1,14 +1,23 @@
+
 # Listes de signalements 
-- Données historiques
-- Signalements usagers
-- Signalements hors périmètre
+Il existe plusieurs listes de signalements, en fonction du rôle et avec des infos différentes.
+| Liste | Description | Entreprise | Admin
+| :--- | :--- | :--- | :---  
+| Données historiques | Les signalements saisis par les entreprises depuis le BO sur des interventions antérieures | Ses données | Données de toutes les entreprises
+| Signalement usagers | Les signalements saisis depuis le FO par les usagers. | Signalements à traiter sur ses territoires d'intervention | Signalement à traiter + auto-traitement sur tous les territoires
+| Signalement hors périmètre | Les signalements déposés sur les territoires non ouvert | Pas d'accès | Tous les signalements
+
 
 ## Données historiques
-Dans le listing des signalements, l'admin a les mêmes infos que l'entreprise, ainsi que des options de recherche et actions supplémentaires qui sont détaillées dans cette page.
 
-**Accès :**
-- En cliquant sur l'item "signalements" dans le menu
-- En cliquant sur le widget dans le dashboard
+### Accès :
+- Entreprise : 
+     - En cliquant sur l'item "Signalements > Mon historique" dans le menu
+     - En cliquant sur le widget dans le dashboard
+
+- Admin : 
+     - En cliquant sur l'item "Signalements > Mon historique" dans le menu
+     - En cliquant sur le widget dans le dashboard
 
 ### Recherche
 Ci-dessous la liste des champs de recherche disponible, par rôle.
@@ -24,7 +33,7 @@ Ci-dessous la liste des champs de recherche disponible, par rôle.
 Concernant les résultats de recherche, on affiche : 
 - Nombre de résultats trouvés
 - Résultats sous forme de tableau classés par ID (dernier créé en premier)
-- 10 résultats par page puis pagination
+- 20 résultats par page puis pagination
 
 Dans le tableau, les info suivantes sont dispo. Sauf mention contraire, elles sont affichés pour tous les rôles : 
 - ID
@@ -53,6 +62,111 @@ Des actions sont disponibles dans la dernière colonne du tableau :
 _____
 
 ## Signalements usagers
+
+### Pour l'entreprise :
+#### Accès : 
+- En cliquant sur l'item "Signalements > Usagers" dans le menu
+- En cliquant sur le widget dans le dashboard
+
+#### Recherche
+| Champ | Type | Options | 
+| :--- | :--- | :--- |   
+| Recherche sur la date de dépôt| Date picker | /  
+| Recherche sur nom de la commune et CP | Autocomplete | /  
+| Niveau d'infestation | Dropdown | Toutes / 0 - Nulle / 1 - Faible / 2 - Moyenne / 3 - Elevée / 4 - Très élevée 
+| Statut du signalement | Dropdown | Tous / Nouveau / En cours / Traité / Fermé / Refusé 
+| Procédure | Dropdown | Toutes / Contact usager / Estimation envoyée / Estimation acceptée / Estimation refusée 
+
+#### Résultats (tableau)
+Concernant les résultats de recherche, on affiche : 
+- Nombre de résultats trouvés
+- Résultats sous forme de tableau classés par ID (dernier créé en premier)
+- 20 résultats par page puis pagination
+
+Dans le tableau, les info suivantes sont dispo : 
+- ID
+- Date de création du signalement
+- Adresse : CP et commune 
+- Niveau d'infestation sous forme de label -> chaque niveau a sa couleur
+    - 0 : couleur success #18753C
+    - 1 : couleur secondaire #E4794A
+    - 2 : couleur warning #B34000
+    - 3 : couleur error #CE0500
+    - 4 : couleur gris texte #161616
+- Statut du signalement (texte avec pastille) 
+    - Nouveau : le signalement vient d'être déposé et l'entreprise ne l'a pas pris en charge
+    - En cours : l'entreprise a fait une action
+    - Traité : l'entreprise a marqué le signalement comme traité
+    - Fermé : le signalement est fermé (plusieurs motifs possibles)
+    - Refusé : l'entreprise a refusé le signalement
+- Procédure (sous forme de progression) : 
+    - Contact usager (20%)
+    - Estimation envoyée (40%)
+    - Estimation acceptée (60%)
+    - Estimation refusée (100%) -> ferme le signalement
+    - Intervention faite (80%)
+    - Confirmation usager (100%)
+
+Des actions sont disponibles dans la dernière colonne du tableau : 
+- Afficher le signalement (icône flèche)
+
+
+### Pour l'entreprise :
+La liste comprend les signalements à traiter, ainsi que les signalements en auto-traitement.
+#### Accès : 
+- En cliquant sur l'item "Signalements > Usagers" dans le menu
+- En cliquant sur le widget dans le dashboard
+
+#### Recherche
+| Champ | Type | Options |
+| :--- | :--- | :--- | 
+| Recherche sur la date de dépôt| Date picker | /  
+| Recherche sur nom de la commune et CP | Autocomplete | / 
+| Territoire | Dropdown | Tous / Liste des territoires
+| Type de signalement | Dropdwon | A traiter / auto-traitement 
+| Niveau d'infestation | Dropdown | Toutes / 0 - Nulle / 1 - Faible / 2 - Moyenne / 3 - Elevée / 4 - Très élevée  
+| Etat de l'infestation | Dropdown | Tous / Résolu / Non résolu 
+| Statut du signalement | Dropdown | Tous / Nouveau / En cours / Traité / Fermé / Refusé 
+| Motif de clôture | Dropdown | Tous / Problème résolu / Estimations refusées / Arrêt usager 
+
+#### Résultats (tableau)
+Concernant les résultats de recherche, on affiche : 
+- Nombre de résultats trouvés
+- Résultats sous forme de tableau classés par ID (dernier créé en premier)
+- 20 résultats par page puis pagination
+
+Dans le tableau, les info suivantes sont dispo : 
+- ID
+- Date de création du signalement
+- Adresse : CP et commune 
+- Niveau d'infestation sous forme de label -> chaque niveau a sa couleur
+    - 0 : couleur success #18753C
+    - 1 : couleur secondaire #E4794A
+    - 2 : couleur warning #B34000
+    - 3 : couleur error #CE0500
+    - 4 : couleur gris texte #161616
+- Statut du signalement (texte avec pastille) 
+    - Nouveau : le signalement vient d'être déposé et l'entreprise ne l'a pas pris en charge
+    - En cours : l'entreprise a fait une action
+    - Traité : l'entreprise a marqué le signalement comme traité
+    - Fermé : le signalement est fermé (plusieurs motifs possibles)
+    - Refusé : l'entreprise a refusé le signalement
+- Procédure pour les signalements à traiter (sous forme de progression) : 
+    - Contact usager (20%)
+    - Estimation envoyée (40%)
+    - Estimation acceptée (60%)
+    - Estimation refusée (100%) -> ferme le signalement
+    - Intervention faite (80%)
+    - Confirmation usager (100%)
+- Procédure pour les signalements auto-traitement (sous forme de progression)
+    - Protocole envoyé (33%)
+    - Feedback envoyé (66%)
+    - Confirmation usager (100%) 
+- Entreprise intervenante -> nom de l'entreprise dont l'usager a accepté l'estimation
+
+Des actions sont disponibles dans la dernière colonne du tableau : 
+- Afficher le signalement (icône flèche)
+- Archiver le signalement 
 _____
 
 ## Signalements hors périmètre
@@ -60,13 +174,13 @@ Dans le listing des signalements hors périmètre est disponible uniquement pour
 Il regroupe tous les signalements déposés sur les territoires pas encore ouverts.
 
 **Accès :**
-- En cliquant sur l'item "hors périmètre" dans le menu
+- En cliquant sur l'item "signalements > hors périmètre" dans le menu
 - En cliquant sur le widget dans le dashboard
 
 ### Recherche
 Ci-dessous la liste des champs de recherche disponible.
 - Recherche sur nom de la commune et CP -> Autocomplete
-- Recherche sur le département -> liste déroulante avec choix unique
+- Recherche sur le territoire -> liste déroulante avec choix unique
 - Date de dépôt -> date picker
 
 ### Résultats (tableau)
@@ -75,7 +189,8 @@ Concernant les résultats de recherche, on affiche :
 - Résultats sous forme de tableau classés par ID (dernier créé en premier)
 - 20 résultats par page puis pagination
 
-Dans le tableau, les info suivantes sont dispo :  
-- ID (possible de trier via l'en-tête)
-- Date de création du signalement (possible de trier via l'en-tête)
+Dans le tableau, les info suivantes sont dispo (on peut les trier en cliquant sur l'en-tête)
+- ID 
+- Date de création du signalement 
 - Adresse : CP et commune 
+- Territoire : numéro de département
