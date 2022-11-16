@@ -1,4 +1,3 @@
-
 ## Principes de la plateforme
 ### Rôles
 Il existe 2 rôles avec une hiérarchie : 
@@ -35,15 +34,17 @@ Infos du signalement :
 - ID
 - Date de création 
 - Statut (nouveau / en cours / traité / fermé / refusé)
+    - Un motif de clôture
 - Un niveau d'infestation estimé
-- Un statut d'infestation (résolue ou non)
+- Un état d'infestation (résolue ou non)
+- Une procédure
 - Les infos de l'intervention
 - Coordonnées de l'usager
 
 Actions possibles : 
 - Afficher
 - Contacter l'usager
-- Envoyer un devis (entreprise uniquement)
+- Envoyer une estimation (entreprise uniquement)
 - Refuser
 - Marquer comme traité
 - Supprimer (admin uniquement)
@@ -56,15 +57,15 @@ Infos du signalement :
 - ID
 - Date de création 
 - Statut (en cours / fermé)
+    - Un motif de clôture
 - Un niveau d'infestation estimé
-- Un statut d'infestation (résolue ou non)
-- Les infos de l'intervention
+- Un état d'infestation (résolue ou non)
+- Une procédure
 - Coordonnées de l'usager
 
 Actions possibles (admin uniquement) : 
 - Afficher
 - Supprimer
-- Basculer en "à traiter"
 
 ### Les signalement historiques
 Il s'agit des signalements créés par les entreprises dans le BO.
@@ -75,8 +76,7 @@ Ils sont dans une liste à part.
 Infos du signalement : 
 - ID
 - Date de création 
-- Le statut fermé
-- Un niveau d'infestation estimé
+- Un niveau d'infestation
 - Les infos de l'intervention
 - Coordonnées de l'usager
 
@@ -99,6 +99,18 @@ Actions possibles (admin uniquement) :
 - Afficher
 - Supprimer
 
+### Statut du signalement 
+- Signalements à traiter
+    - Nouveau : le signalement vient d'être déposé et l'entreprise ne l'a pas pris en charge
+    - En cours : l'entreprise a fait une action
+    - Traité : l'entreprise a marqué le signalement comme traité
+    - Fermé : le signalement est fermé (plusieurs motifs possibles)
+    - Refusé : l'entreprise a refusé le signalement
+- Signalements auto-traitement : 
+    - En cours : statut par défaut après dépôt
+    - Fermé : l'usager confirme la fin de l'infestation ou met fin à la procédure
+- Signalements historiques : pas de statut
+- Signalements hors périmètre : pas de statut
 
 ### Niveau de l'infestation
 A chaque signalement est associé un niveau d'infestation.
@@ -111,6 +123,39 @@ Le niveau d'infestation donne une information sur la criticité de la situation.
 | 2      | Moyenne | Insecte ou larve visible avec recherche approfondie/ Traces laissées par l'insecte | warning #B34000 |
 | 3      | Elevée | Insecte ou larve visible à l'œil nu sans recherche approfondie / Traces laissées par l'insecte | error #CE0500 |
 | 4      | Très élevée | Plusieurs logements connectés / Traces laissées par l'insecte / Insecte ou larve visible à l'œil nu sans recherche approfondie | gris texte #161616 |
+
+#### Etat de l'infestation
+- Résolu : 
+    - l'usager confirme qu'il n'a plus de punaise de lit après traitement
+    - Le signalement est fermé suite à sa confirmation
+- Non résolu : 
+    - l'usager indique avoir toujours un problème de punaise après traitement
+    - le signalement est fermé (choix de l'usager)
+
+#### Procédure de traitement
+En fonction des actions faites par les entreprises et usagers, la procédure évolue.
+Elle est affichée sous forme de barre de progression.
+
+- Procédure pour les signalements à traiter (sous forme de progression) : 
+    - L'entreprise contacte l'usager (20%)
+    - Estimation envoyée (40%)
+    - Estimation acceptée par l'usager (60%)
+    - Estimation refusée par l'usager (100%) -> ferme le signalement pour l'entreprise
+    - L'entreprise marque l'intervention comme faite (80%)
+    - L'usager confirme qu'il n'a plus de problème OU arrête la procédure (100%)
+- Procédure pour les signalements auto-traitement (sous forme de progression)
+    - Protocole envoyé par email (33%)
+    - Feedback envoyé (66%)
+    - L'usager confirme qu'il n'a plus de problème OU arrête la procédure (100%)
+
+#### Clôture et motifs de clôture
+- Problème résolu : l'usager confirme ne plus avoir de problème après traitement
+- Estimation refusée (entreprise uniquement) : l'usager refuse l'estimation -> cela clôture le signalement pour l'entreprise concernée
+- Autre entreprise (entreprise uniquement) : l'usager accepte l'estimation d'une autre entreprise -> cela clôture le signalement pour l'entreprise non choisie
+- Arrêt usager : l'usager met fin à la procédure. Plusieurs cas possibles : 
+    - Il a refusé toutes les estimations et refusé l'auto-traitement
+    - Il refuse la mise en relation avec les pro après l'échec de l'auto-traitement
+    - Il refuse l'auto-traitement ou une nouvelle mise en relation après l'échec de l'intervention pro
 
 ----
 
