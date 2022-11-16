@@ -125,7 +125,7 @@ Une fois l'estimation envoyée, l'usager peut l'accepter ou la refuser depuis sa
     - Affichage d'un message d'avertissement sur la page de suivi
     - Envoi d'un email "plus d'estimation dispo" à l'usager proposant l'auto-traitement ou l'arrêt de la procédure
     - Signalement "en cours" pour les admin, en attendant la réponse de l'usager
-    - Signalement "fermé" pour les entreprises avec le motif "estimations refusées"
+    - Signalement "fermé" pour l'entreprise avec le motif "estimation refusée"
 
 ## 4. Marquer le signalement comme traité
 Une fois l'estimation acceptée et l'intervention faite, l'entreprise en charge de traiter le signalement peut marquer son signalement comme traité. Elle indique ainsi que son intervention est faite.
