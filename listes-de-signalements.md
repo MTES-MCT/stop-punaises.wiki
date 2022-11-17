@@ -75,7 +75,6 @@ _____
 | Recherche sur nom de la commune et CP | Autocomplete | /  
 | Niveau d'infestation | Dropdown | Toutes / 0 - Nulle / 1 - Faible / 2 - Moyenne / 3 - Elevée / 4 - Très élevée 
 | Statut du signalement | Dropdown | Tous / Nouveau / En cours / Traité / Fermé / Refusé 
-| Procédure | Dropdown | Toutes / Contact usager / Estimation envoyée / Estimation acceptée / Estimation refusée 
 
 #### Résultats (tableau)
 Concernant les résultats de recherche, on affiche : 
@@ -99,13 +98,6 @@ Dans le tableau, les info suivantes sont dispo :
     - Traité : l'entreprise a marqué le signalement comme traité
     - Fermé : le signalement est fermé (plusieurs motifs possibles)
     - Refusé : l'entreprise a refusé le signalement
-- Procédure (sous forme de progression) : 
-    - Contact usager (20%)
-    - Estimation envoyée (40%)
-    - Estimation acceptée (60%)
-    - Estimation refusée (100%) -> ferme le signalement
-    - Intervention faite (80%)
-    - Confirmation usager (100%)
 
 Des actions sont disponibles dans la dernière colonne du tableau : 
 - Afficher le signalement (icône flèche)
