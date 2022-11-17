@@ -170,7 +170,7 @@ Des actions sont disponibles dans la dernière colonne du tableau :
 _____
 
 ## Signalements hors périmètre
-Dans le listing des signalements hors périmètre est disponible uniquement pour l'admin.
+La liste des signalements hors périmètre est disponible uniquement pour l'admin.
 Il regroupe tous les signalements déposés sur les territoires pas encore ouverts.
 
 **Accès :**
