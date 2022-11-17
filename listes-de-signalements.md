@@ -12,11 +12,11 @@ Il existe plusieurs listes de signalements, en fonction du rôle et avec des inf
 
 ### Accès :
 - Entreprise : 
-     - En cliquant sur l'item "Signalements > Mon historique" dans le menu
+     - En cliquant sur l'item "Historique" dans le menu
      - En cliquant sur le widget dans le dashboard
 
 - Admin : 
-     - En cliquant sur l'item "Signalements > Mon historique" dans le menu
+     - En cliquant sur l'item "Historique" dans le menu
      - En cliquant sur le widget dans le dashboard
 
 ### Recherche
@@ -65,7 +65,7 @@ _____
 
 ### Pour l'entreprise :
 #### Accès : 
-- En cliquant sur l'item "Signalements > Usagers" dans le menu
+- En cliquant sur l'item "Signalements" dans le menu
 - En cliquant sur le widget dans le dashboard
 
 #### Recherche
@@ -114,7 +114,7 @@ Des actions sont disponibles dans la dernière colonne du tableau :
 ### Pour l'admin :
 La liste comprend les signalements à traiter, ainsi que les signalements en auto-traitement.
 #### Accès : 
-- En cliquant sur l'item "Signalements > Usagers" dans le menu
+- En cliquant sur l'item "Signalements" dans le menu
 - En cliquant sur le widget dans le dashboard
 
 #### Recherche
@@ -174,7 +174,7 @@ La liste des signalements hors périmètre est disponible uniquement pour l'admi
 Il regroupe tous les signalements déposés sur les territoires pas encore ouverts.
 
 **Accès :**
-- En cliquant sur l'item "signalements > hors périmètre" dans le menu
+- En cliquant sur l'item "hors périmètre" dans le menu
 - En cliquant sur le widget dans le dashboard
 
 ### Recherche
