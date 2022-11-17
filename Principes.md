@@ -25,7 +25,7 @@ Chaque élément a un ID unique.
 
 Les signalements peuvent être de 4 types.     
 2 types de signalements usagers et 2 types autres.
-Chaque type de signalement à ses propres spécificités.
+Chaque type de signalement a ses propres spécificités.
 
 ## Les signalements usagers
 ![image](https://user-images.githubusercontent.com/97226289/202404203-e84e4fa5-2c36-4a57-a2e1-69dc35687031.png)
