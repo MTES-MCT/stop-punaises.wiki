@@ -1,5 +1,5 @@
-## Principes de la plateforme
-### Rôles
+# Principes de la plateforme
+## Rôles
 Il existe 2 rôles avec une hiérarchie : 
 - Admin (a les droits des entreprises + des droits spécifiques)
 - Entreprise
@@ -7,7 +7,7 @@ Il existe 2 rôles avec une hiérarchie :
 Il n'est pas prévu d'avoir de compte employé.
 Une entreprise = un seul compte.
 
-### Items
+## Items
 Les éléments principaux de la plateforme sont : 
 - Les signalements
     - à traiter
@@ -21,10 +21,14 @@ Chaque élément a un ID unique.
 
 ----
 
-## Les signalements
+# Les signalements
 
 Les signalements peuvent être de 4 types.     
+2 types de signalements usagers et 2 types autres.
 Chaque type de signalement à ses propres spécificités.
+
+## Les signalements usagers
+![image](https://user-images.githubusercontent.com/97226289/202404203-e84e4fa5-2c36-4a57-a2e1-69dc35687031.png)
 
 ### Les signalements à traiter 
 Il s'agit des signalements déposés par l'usager via le formulaire.     
@@ -67,37 +71,6 @@ Actions possibles (admin uniquement) :
 - Afficher
 - Supprimer
 
-### Les signalement historiques
-Il s'agit des signalements créés par les entreprises dans le BO.
-L'entreprise voit les signalements de son entreprise.     
-L'admin voit tous les signalements de toutes les entreprises.     
-Ils sont dans une liste à part.
-
-Infos du signalement : 
-- ID
-- Date de création 
-- Un niveau d'infestation
-- Les infos de l'intervention
-- Coordonnées de l'usager
-
-Actions possibles : 
-- Afficher
-- Créer
-- Editer
-- Supprimer
-
-### Les signalements hors périmètre
-Il s'agit des signalements déposés par des usagers sur des territoires pas encore ouverts.     
-Ils sont uniquement visibles par les admin et sont dans une liste à part.
-
-Infos du signalement : 
-- ID
-- Date de création
-- Coordonnées de l'usager
-
-Actions possibles (admin uniquement) : 
-- Afficher
-- Supprimer
 
 ### Statut du signalement 
 - Signalements à traiter
@@ -152,10 +125,43 @@ Elle est affichée sous forme de barre de progression.
 - Problème résolu : l'usager confirme ne plus avoir de problème après traitement
 - Estimation refusée (entreprise uniquement) : l'usager refuse l'estimation -> cela clôture le signalement pour l'entreprise concernée
 - Autre entreprise (entreprise uniquement) : l'usager accepte l'estimation d'une autre entreprise -> cela clôture le signalement pour l'entreprise non choisie
+- Refus entreprise (entreprise uniquement) : l'entreprise refuse le signalement -> cela clôture le signalement pour l'entreprise concernée
 - Arrêt usager : l'usager met fin à la procédure. Plusieurs cas possibles : 
     - Il a refusé toutes les estimations et refusé l'auto-traitement
     - Il refuse la mise en relation avec les pro après l'échec de l'auto-traitement
     - Il refuse l'auto-traitement ou une nouvelle mise en relation après l'échec de l'intervention pro
+
+## Les signalement historiques
+Il s'agit des signalements créés par les entreprises dans le BO.
+L'entreprise voit les signalements de son entreprise.     
+L'admin voit tous les signalements de toutes les entreprises.     
+Ils sont dans une liste à part.
+
+Infos du signalement : 
+- ID
+- Date de création 
+- Un niveau d'infestation
+- Les infos de l'intervention
+- Coordonnées de l'usager
+
+Actions possibles : 
+- Afficher
+- Créer
+- Editer
+- Supprimer
+
+## Les signalements hors périmètre
+Il s'agit des signalements déposés par des usagers sur des territoires pas encore ouverts.     
+Ils sont uniquement visibles par les admin et sont dans une liste à part.
+
+Infos du signalement : 
+- ID
+- Date de création
+- Coordonnées de l'usager
+
+Actions possibles (admin uniquement) : 
+- Afficher
+- Supprimer
 
 ----
 
