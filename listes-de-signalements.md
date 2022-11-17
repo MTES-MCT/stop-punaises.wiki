@@ -111,7 +111,7 @@ Des actions sont disponibles dans la dernière colonne du tableau :
 - Afficher le signalement (icône flèche)
 
 
-### Pour l'entreprise :
+### Pour l'admin :
 La liste comprend les signalements à traiter, ainsi que les signalements en auto-traitement.
 #### Accès : 
 - En cliquant sur l'item "Signalements > Usagers" dans le menu
