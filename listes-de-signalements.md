@@ -162,29 +162,37 @@ Des actions sont disponibles dans la dernière colonne du tableau :
 _____
 
 ## Signalements hors périmètre
-La liste des signalements hors périmètre est disponible uniquement pour l'admin.
-Il regroupe tous les signalements déposés sur les territoires pas encore ouverts.
 
-**Accès :**
+La liste des signalements hors périmètre est disponible uniquement pour l'admin. Elle regroupe tous les signalements déposés sur les territoires pas encore ouverts.
+
+[Voir maquette](https://xd.adobe.com/view/2b4d3ce7-960a-41ba-b226-bbcd83297f51-7e1e/screen/4cba8f33-4940-4ea3-a9d4-b937be6d6533/)
+
+![image](https://user-images.githubusercontent.com/97226289/202683118-1f505798-1406-49c0-a767-9fb2a90ca102.png)
+
+
+Titre de  la page : **Signalements hors périmètre**
+
+### Accès :
 - En cliquant sur l'item "hors périmètre" dans le menu
 - En cliquant sur le widget dans le dashboard
 
 ### Recherche
 Ci-dessous la liste des champs de recherche disponible.
-- Recherche sur nom de la commune et CP -> Autocomplete
+
+- Recherche sur le CP
 - Recherche sur le territoire -> liste déroulante avec choix unique
 - Date de dépôt -> date picker
 
 ### Résultats (tableau)
-Concernant les résultats de recherche, on affiche : 
+Concernant les résultats de recherche, on affiche :
 - Nombre de résultats trouvés
 - Résultats sous forme de tableau classés par ID (dernier créé en premier)
 - 20 résultats par page puis pagination
 
 Dans le tableau, les info suivantes sont dispo (on peut les trier en cliquant sur l'en-tête)
-- ID 
-- Date de création du signalement 
-- Adresse : CP et commune 
+- ID
+- Date de création du signalement
+- Adresse : Code postal
 - Territoire : numéro de département
 
 ### Actions
