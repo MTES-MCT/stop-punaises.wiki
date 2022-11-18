@@ -131,6 +131,7 @@ Dans le tableau, les info suivantes sont dispo :
 - ID
 - Date de création du signalement
 - Adresse : CP et commune 
+- Type : à traiter / auto-traitement
 - Niveau d'infestation sous forme de label -> chaque niveau a sa couleur
     - 0 : couleur success #18753C
     - 1 : couleur secondaire #E4794A
@@ -154,7 +155,6 @@ Dans le tableau, les info suivantes sont dispo :
     - Protocole envoyé (33%)
     - Feedback envoyé (66%)
     - Confirmation usager (100%) 
-- Entreprise intervenante -> nom de l'entreprise dont l'usager a accepté l'estimation
 
 Des actions sont disponibles dans la dernière colonne du tableau : 
 - Afficher le signalement (icône flèche)
@@ -186,3 +186,7 @@ Dans le tableau, les info suivantes sont dispo (on peut les trier en cliquant su
 - Date de création du signalement 
 - Adresse : CP et commune 
 - Territoire : numéro de département
+
+### Actions
+- Afficher : dans une modale
+- Archiver
