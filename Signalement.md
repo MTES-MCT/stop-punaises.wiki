@@ -50,7 +50,7 @@ Prérequis entreprise :
 **User flow**
 1. Accès au nouveau signalement
 3. Clic sur "envoyer une estimation"
-4. Saisie du formulaire (tarif estimé + raison refus)
+4. Saisie du formulaire (tarif estimé + commentaire)
 5. Clic sur "valider"
 
 **Conséquences**
