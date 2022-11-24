@@ -42,7 +42,7 @@ Les messages sont composés de :
 | Messages avec {nom de l'entreprise} | Vos échanges avec l'entreprise {nom de l'entreprise} | Label "Nouveau" quand nouveau message non lu | L'entreprise a envoyé un message à l'usager | En savoir plus -> ouverture de la page message
 | Estimation {nom de l'entreprise} | L'entreprise {nom de l'entreprise} vous a envoyé une estimation | Label "Nouveau" quand estimation non répondu / Label "Estimation acceptée" ou "Estimation refusée" | L'entreprise a envoyé une estimation à l'usager | En savoir plus -> ouverture de la modale
 | Traitement effectué | L'entreprise {nom de l'entreprise} a indiqué avoir traité votre domicile | Non | L'entreprise a marqué le traitement comme effectué dans le BO | Non
-| Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (15 jours après le signalement marqué comme terminé) | En savoir plus -> ouverture modale
+| Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (30 jours après le signalement traité comme terminé) | En savoir plus -> ouverture modale
 
 **NB:**
 Les événements "Messages avec {nom de l'entreprise}" et "Estimation {nom de l'entreprise}" sont mis à jour en fonction des actions effectuées.    
