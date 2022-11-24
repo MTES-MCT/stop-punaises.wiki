@@ -43,9 +43,9 @@ Les messages sont composés de :
 | Estimation {nom de l'entreprise} | L'entreprise {nom de l'entreprise} vous a envoyé une estimation | Label "Nouveau" quand estimation non répondu / Label "Estimation acceptée" ou "Estimation refusée" | L'entreprise a envoyé une estimation à l'usager | En savoir plus -> ouverture de la modale
 | Traitement effectué | L'entreprise {nom de l'entreprise} a indiqué avoir traité votre domicile | Non | L'entreprise a marqué le traitement comme effectué dans le BO | Non
 | Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (30 jours après le signalement traité comme terminé) | En savoir plus -> ouverture modale
-| Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème
-| Signalement terminé | Vous avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure.
-| Signalement transféré | Votre signalement a bien été transmis aux entreprises labellisées. Elles vous contacteront au plus vite. | Non | L'usager change de procédure depuis l'auto-traitement.
+| Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème | Non
+| Signalement terminé | Vous avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure. | Non
+| Signalement transféré | Votre signalement a bien été transmis aux entreprises labellisées. Elles vous contacteront au plus vite. | Non | L'usager change de procédure depuis l'auto-traitement. | Non
 
 **NB:**
 Les événements "Messages avec {nom de l'entreprise}" et "Estimation {nom de l'entreprise}" sont mis à jour en fonction des actions effectuées.    
@@ -92,7 +92,7 @@ Les messages sont composés de :
 | Signalement déposé | Votre signalement a bien été enregistré sur Stop Punaises. | Non | Signalement enregistré sur la plateforme | Non
 | Protocole envoyé | Le protocole d'auto-traitement est disponible. | Non | L'email protocole a été envoyé | Télécharger le protocole -> Même comportement que le bouton
 | Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (45 jours après l'envoi du protocole) | En savoir plus -> ouverture page suivi
-| Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème
-| Signalement terminé | Votre avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure.
+| Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème | Non
+| Signalement terminé | Votre avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure. | Non
 
 
