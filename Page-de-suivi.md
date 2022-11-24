@@ -88,7 +88,7 @@ Les messages sont composés de :
 | :--- | :--- | :--- | :--- | :---
 | Signalement déposé | Votre signalement a bien été enregistré sur Stop Punaises. | Non | Signalement enregistré sur la plateforme | Non
 | Protocole envoyé | Le protocole d'auto-traitement est disponible. | Non | L'email protocole a été envoyé | Télécharger le protocole -> Même comportement que le bouton
-| Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (45 jours après l'envoi du protocole) | En savoir plus -> ouverture modale
+| Suivi du traitement | Votre problème de punaises est-il résolu ? | Label "Nouveau" tant que pas de réponse de l'usager | Email de suivi envoyé (45 jours après l'envoi du protocole) | En savoir plus -> ouverture page suivi
 | Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème
 | Signalement terminé | Votre avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure.
 
