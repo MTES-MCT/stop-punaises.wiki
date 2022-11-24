@@ -162,14 +162,19 @@ L'email est envoyé 30 jours après que le signalement a été marqué comme tra
 L'email est envoyé 45 jours après l'envoi de protocole par email.
 
 **User flow**
-1. Accès à la page de suivi dans l'email
-2. Clic sur "L'infestation est résolue" 
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "suivi du traitement" de la page de suivi
+3. Clic sur "Mon problème est résolu"
 
 **Conséquences**
-- Message d'info affiché sur la page de suivi
-- Le signalement passe en statut "fermé" sur le BO pour l'admin avec le motif "problème résolu"
-- L'infestation est marquée comme résolue
+- FO : -> [voir ici](https://xd.adobe.com/view/f7c127ce-f9de-4bf7-9b92-f799a3769859-a292/screen/cee2d1d5-a691-4d63-85db-d6a04055c549/)
+    - Retour sur la page de suivi avec un Success message 
+    - Message d'info "Problème résolu" est ajouté dans le détail des événements de la page de suivi
+    - Les boutons "télécharger le protocole" et "trouver une entreprise" sont masqués sur la page de suivi
+    - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
+- BO: 
+    - Le signalement passe en statut "fermé" sur le BO pour l'admin avec le motif "problème résolu"
+    - L'infestation est marquée comme résolue
 
 
 ## 6. Infestations non résolues
@@ -206,18 +211,26 @@ Si choix arrêt de la procédure :
 L'email est envoyé 45 jours après l'envoi de protocole par email.
 
 **User flow**
-1. Accès à la page de suivi dans l'email
-2. Clic sur "J'ai encore un problème de punaise" 
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "suivi du traitement" de la page de suivi
+3. Clic sur "J'ai toujours des punaises"
+4. Accès à une seconde page avec 2 choix : 
+    - 4. a Trouver une entreprise
+    - 4. b Arrêter la procédure
 
-**Conséquences**
-- Message d'info sur la page de suivi avec choix : 
-    - mise en relation avec entreprises
-    - arrêt de la procédure
+**Conséquences 4. a Trouver une entreprise**
+- FO : -> [voir ici](https://xd.adobe.com/view/f7c127ce-f9de-4bf7-9b92-f799a3769859-a292/screen/93e59dd2-d666-46b9-b337-aebd9177a084/)
+    - Page de suivi "à traiter" à la première étape avec un Success message 
+    - Message d'info "Signalement transféré" est ajouté dans le détail des événements de la page de suivi
+- BO: 
+    - Le signalement passe en "nouveau" pour les entreprises qui peuvent envoyer des estimations / prendre contact
 
-Si choix mise en relation : 
-- Le signalement passe en "nouveau" pour les entreprises qui peuvent envoyer des estimations / prendre contact
-
-Si choix arrêt de la procédure : 
-- Le signalement passe en statut "fermé" pour l'admin avec le motif "arrêt usager"
-- L'infestation est notée comme non résolue
+**Conséquences 4. b Arrêter la procédure**
+- FO: ->[voir ici](https://xd.adobe.com/view/f7c127ce-f9de-4bf7-9b92-f799a3769859-a292/screen/e9b2b236-7840-444f-a5d1-beb2496f8345/)
+    - Retour sur la page de suivi avec un Success message 
+    - Message d'info "Signalement terminé" est ajouté dans le détail des événements de la page de suivi
+    - Les boutons "télécharger le protocole" et "trouver une entreprise" sont masqués sur la page de suivi
+    - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
+- BO: 
+    - Le signalement passe en statut "fermé" pour l'admin avec le motif "arrêt usager"
+    - L'infestation est notée comme non résolue
