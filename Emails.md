@@ -23,6 +23,7 @@ Après le dépôt de signalement sur la plateforme, différents emails sont envo
 | **Traitement effectué** | L'entreprise a marqué l'intervention comme terminée | Lien vers page de suivi usager
 | **Suivi post-traitement** | 30 jours après que le signalement a été marqué comme "terminé" | Lien vers page de suivi usager
 | **Suivi auto-traitement** | 45 jours après envoi de l'auto-traitement | Lien vers page de suivi usager
+| **Aucune entreprise dispo** | Toutes les entreprises refusent le signalement | Lien vers page de suivi usager
 
 
 ## Emails pour les entreprises
