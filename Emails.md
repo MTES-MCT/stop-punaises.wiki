@@ -15,14 +15,14 @@ Après le dépôt de signalement sur la plateforme, différents emails sont envo
 
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
-| **Accusé réception** | Dépôt du signalement après le choix "prise en charge pro" par l'usager | / |
+| **Accusé réception** | Dépôt du signalement après le choix "prise en charge pro" par l'usager | Lien vers page de suivi usager |
 | **Envoi protocole auto-traitement** | Dépôt du signalement après le choix "auto-traitement" par l'usager | Lien vers page de suivi usager |
 | **Signalement hors périmètre** | Dépôt d'un signalement hors périmètre (territoire non ouvert) | Même email que pour l'auto-traitement
-| **Nouveau devis** | Une entreprise envoie un devis | Lien vers page de suivi usager
+| **Nouvelle estimation** | Une entreprise envoie un devis | Lien vers page de suivi usager
 | **Nouveau message** | Une entreprise contacte l'usager | Lien vers page de suivi usager
+| **Traitement effectué** | L'entreprise a marqué l'intervention comme terminée | Lien vers page de suivi usager
 | **Suivi post-traitement** | 30 jours après que le signalement a été marqué comme "terminé" | Lien vers page de suivi usager
 | **Suivi auto-traitement** | 45 jours après envoi de l'auto-traitement | Lien vers page de suivi usager
-| **Devis validé** | L'usager accepte le devis d'une entreprise | Lien vers page de suivi usager
 
 
 ## Emails pour les entreprises
@@ -31,5 +31,10 @@ Le tableau ci-dessous liste les emails générés par la plateforme et l'action 
 
 | Email | Déclencheur | Commentaire |
 | :--- | :--- | :--- |
-| **Nouveau signalement** | Nouveau signalement déposé depuis le formulaire FO | Une entreprise reçoit uniquement les signalements FO sur ses territoires d'intervention
+| **Nouveau signalement** | Nouveau signalement déposé depuis le formulaire FO | Une entreprise reçoit uniquement les signalements FO sur ses territoires d'intervention / Lien vers le signalement
+| **Nouveau message** | L'usager a répondu à un message | Lien vers le signalement
+| **Estimation refusée** | L'usager a refusé l'estimation | Lien vers le signalement
+| **Estimation acceptée** | L'usager a accepté l'estimation | Lien vers le signalement
+| **Signalement clôturé** | Le signalement est clôturé pour problème résolu | Lien vers le signalement
+| **Procédure arrêtée** | L'usager met fin à la procédure | Lien vers le signalement
 
