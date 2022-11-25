@@ -101,48 +101,40 @@ Une fois l'estimation envoyée, l'usager peut l'accepter ou la refuser depuis sa
 
 ### 3. a. Accepter une estimation
 **User flow**
-1. Accès à la page de suivi dans l'email
-2. Clic sur "accepter l'estimation"
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "Estimation [nom de l'entreprise]" de la page de suivi -> [voir ici](https://xd.adobe.com/view/f42d9963-8c39-4d0e-9305-d2781bbb7d15-a17e/)
+3. Clic sur "Accepter" dans la modale -> [voir ici](https://xd.adobe.com/view/f42d9963-8c39-4d0e-9305-d2781bbb7d15-a17e/)
 
 **Conséquences**
-- Dans tous les cas : 
-    - Affichage d'un message de confirmation sur la page de suivi
-    - Envoi d'un email de confirmation à l'usager
-    - Envoi d'un email de confirmation à l'entreprise
-
-- Pour l'entreprise dont l'estimation a été accepté : 
-    - Le signalement reste en cours
-    - Les info de l'usager sont affichées
-    - Une info "estimation acceptée" est ajoutée sur le listing des signalements à traiter de l'entreprise
-
-- Pour les entreprises qui avaient des estimations ou message en cours : 
-    - Envoi d'un email de à l'entreprise pour les informer qu'une autre entreprise a été choisie
-    - Le signalement est bloqué pour les autres entreprises du territoire, il passe en statut "fermé" avec un motif "choix d'une autre entreprise" pour elles
-
-- Pour l'admin : 
-    - Une info "estimation acceptée" est ajoutée sur le listing des signalements
+- FO : -> [voir ici](https://xd.adobe.com/view/f42d9963-8c39-4d0e-9305-d2781bbb7d15-a17e/screen/b0736dda-861b-4c6f-bd7e-10ca276f4b2f/)
+    - Retour sur la page de suivi avec un Success message 
+    - Le badge du message "Estimation [nom de l'entreprise]" est mis à jour dans le détail des événements de la page de suivi
+    - Les autres estimations en cours sont marquées comme refusées (avec le badge "estimation refusée")
+- BO: 
+    - Les coordonnées de l'usager sont affichées pour l'entreprise
+    - Envoi d'un email à l'entreprise pour l'informer qu'elle a été choisie
+    - Une info "estimation acceptée" est ajoutée sur le listing des signalements à traiter de l'entreprise & de l'admin
+    - L'infestation est marquée comme résolue
+    - Envoi d'un email aux autres entreprises pour les informer qu'une autre entreprise a été choisie
+    - Le signalement est fermé pour les autres entreprises avec un motif "choix d'une autre entreprise"
 
 ### 3. b. Refuser une estimation
 **User flow**
-1. Accès à la page de suivi via le bouton dans l'email
-2. Clic sur "refuser l'estimation"
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "Estimation [nom de l'entreprise]" de la page de suivi -> [voir ici](https://xd.adobe.com/view/f42d9963-8c39-4d0e-9305-d2781bbb7d15-a17e/)
+3. Clic sur "Refuser" dans la modale -> [voir ici](https://xd.adobe.com/view/f42d9963-8c39-4d0e-9305-d2781bbb7d15-a17e/)
 
 **Conséquences**
-- Dans tous les cas : 
-    - Affichage d'un message de confirmation sur la page de suivi usager
+- FO :
+    - Retour sur la page de suivi avec un Success message 
+    - Le badge du message "Estimation [nom de l'entreprise]" est mis à jour dans le détail des événements de la page de suivi
+- Si plus d'entreprise dispo ou dernière estimation : 
+    - Envoi d'un email "plus d'estimation dispo" à l'usager proposant l'auto-traitement ou l'arrêt de la procédure
+- BO: 
     - Envoi d'un email de refus à l'entreprise
     - Signalement "fermé" pour l'entreprise concernée avec le motif "estimation refusée"
-
-- Si des entreprises sont encore dispo : 
-    - Affichage d'un message d'info sur la page de suivi usager
-
-- Si plus d'entreprise dispo ou dernière estimation : 
-    - Affichage d'un message d'avertissement sur la page de suivi
-    - Envoi d'un email "plus d'estimation dispo" à l'usager proposant l'auto-traitement ou l'arrêt de la procédure
     - Signalement "en cours" pour les admin, en attendant la réponse de l'usager
-    - Signalement "fermé" pour l'entreprise avec le motif "estimation refusée"
+
 
 ## 4. Marquer le signalement comme traité
 Une fois l'estimation acceptée et l'intervention faite, l'entreprise en charge de traiter le signalement peut marquer son signalement comme traité. Elle indique ainsi que son intervention est faite.
@@ -164,16 +156,22 @@ Après un délai, un email de feedback est envoyé aux usagers pour s'assurer qu
 L'email est envoyé 30 jours après que le signalement a été marqué comme traité par l'entreprise intervenante.
 
 **User flow**
-1. Accès à la page de suivi dans l'email
-2. Clic sur "L'infestation est résolue" 
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis l'email
+2. Clic sur le lien "En savoir plus" dans le message "suivi du traitement" de la page de suivi 
+3. Ouverture de la page dédiée
+4. Clic sur "Mon problème est résolu"
 
 **Conséquences**
-- Message d'info affiché sur la page de suivi
-- Le signalement passe en statut "fermé" sur le BO pour l'entreprise intervenante
-- Le signalement passe en statut "fermé" sur le BO pour l'admin
-- Le motif de la fermeture est "problème résolu"
-- L'infestation est marquée comme résolue
+- FO : 
+    - Retour sur la page de suivi avec un Success message
+    - Message d'info "Problème résolu" est ajouté dans le détail des événements de la page de suivi
+    - Les boutons "télécharger le protocole" et "arrêter la procédure" sont masqués sur la page de suivi
+    - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
+- BO : 
+    - Le signalement passe en statut "fermé" sur le BO pour l'entreprise intervenante 
+    - Le signalement passe en statut "fermé" sur le BO pour l'admin
+    - Le motif de la fermeture est "problème résolu"
+    - L'infestation est marquée comme résolue
 
 ### 5. b. Les signalements de type *auto-traitement*
 L'email est envoyé 45 jours après l'envoi de protocole par email.
@@ -190,7 +188,8 @@ L'email est envoyé 45 jours après l'envoi de protocole par email.
     - Les boutons "télécharger le protocole" et "trouver une entreprise" sont masqués sur la page de suivi
     - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
 - BO: 
-    - Le signalement passe en statut "fermé" sur le BO pour l'admin avec le motif "problème résolu"
+    - Le signalement passe en statut "fermé" sur le BO pour l'admin et l'entreprise
+    - Le motif de clôture est "problème résolu"
     - L'infestation est marquée comme résolue
 
 
@@ -202,27 +201,39 @@ L'usager peut l'indiquer via l'email de feedback est envoyé aux usagers après 
 L'email est envoyé 30 jours après que le signalement a été marqué comme traité par l'entreprise intervenante.
 
 **User flow**
-1. Accès à la page de suivi dans l'email
-2. Clic sur "J'ai encore un problème de punaise" 
-3. Clic sur "valider"
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "suivi du traitement" de la page de suivi
+3. Clic sur "J'ai toujours des punaises"
+4. Accès à une seconde page avec 3 choix : 
+    - 4. a Trouver une autre entreprise
+    - 4. b Passer à l'auto-traitement
+    - 4. c Arrêter la procédure
 
-**Conséquences**
-- Message d'info sur la page de suivi avec choix : 
-    - remise en relation avec entreprises
-    - auto-traitement 
-    - arrêt de la procédure
+**Conséquences 4. a Trouver une entreprise**
+- FO :
+    - Page de suivi "à traiter" à la première étape avec un Success message 
+    - Message d'info "Nouvelle procédure" est ajouté dans le détail des événements de la page de suivi
+- BO: 
+    - Le signalement passe en "nouveau" pour les entreprises qui peuvent envoyer des estimations / prendre contact
 
-Si choix remise en relation : 
-- Le signalement passe en "nouveau" pour les entreprises qui peuvent à nouveau envoyer des estimations / prendre contact
+**Conséquences 4. b Passer à l'auto-traitement**
+- FO : 
+    - Page de suivi "auto-traitement" à la première étape avec un Success message 
+    - Message d'info "Signalement transféré" est ajouté dans le détail des événements de la page de suivi
+- BO: 
+    - Le signalement passe en "auto-traitement" pour l'admin
+    - Le signalement est fermé pour l'entreprise intervenante avec le motif "arrêt usager"
+    - L'infestation est marqué comme non résolue pour l'entreprise
 
-Si choix auto-traitement : 
-- Le signalement change de type pour l'admin et passe en "auto-traitement" avec un statut "en cours" 
-- Le signalement passe en statut "fermé" pour l'entreprise intervenante avec le motif "arrêt usager"
-- L'infestation est notée comme non résolue
-
-Si choix arrêt de la procédure : 
-- Le signalement passe en statut "fermé" pour l'entreprise intervenante & l'admin avec le motif "arrêt usager"
-- L'infestation est notée comme non résolue
+**Conséquences 4. c Arrêter la procédure**
+- FO: 
+    - Retour sur la page de suivi avec un Success message 
+    - Message d'info "Signalement terminé" est ajouté dans le détail des événements de la page de suivi
+    - Les boutons "télécharger le protocole" et "trouver une entreprise" sont masqués sur la page de suivi
+    - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
+- BO: 
+    - Le signalement passe en statut "fermé" pour l'admin et l'entreprise avec le motif "arrêt usager"
+    - L'infestation est notée comme non résolue
 
 ### 6. b. Les signalements de type *auto-traitement*
 L'email est envoyé 45 jours après l'envoi de protocole par email.
@@ -249,5 +260,5 @@ L'email est envoyé 45 jours après l'envoi de protocole par email.
     - Les boutons "télécharger le protocole" et "trouver une entreprise" sont masqués sur la page de suivi
     - Le lien "en savoir plus" est masqué dans le message "suivi du traitement" de la page de suivi
 - BO: 
-    - Le signalement passe en statut "fermé" pour l'admin avec le motif "arrêt usager"
+    - Le signalement passe en statut "fermé" pour l'admin et l'entreprise avec le motif "arrêt usager"
     - L'infestation est notée comme non résolue
