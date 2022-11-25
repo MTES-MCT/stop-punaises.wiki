@@ -46,6 +46,7 @@ Les messages sont composés de :
 | Problème résolu | Vous avez résolu votre problème ! Merci d'avoir utilisé Stop Punaises. | Non | L'usager a confirmé ne plus avoir de problème | Non
 | Signalement terminé | Vous avez mis fin à la procédure. Merci d'avoir utilisé Stop Punaises. | Non | L'usager arrête la procédure. | Non
 | Signalement transféré | Votre signalement a bien été transmis aux entreprises labellisées. Elles vous contacteront au plus vite. | Non | L'usager change de procédure depuis l'auto-traitement. | Non
+| Nouvelle procédure | Vous entamez une nouvelle procédure. Les entreprises vont vous contacter. | Non | L'usager cherche une nouvelle entreprise après une infestation non résolue | Non
 
 **NB:**
 Les événements "Messages avec {nom de l'entreprise}" et "Estimation {nom de l'entreprise}" sont mis à jour en fonction des actions effectuées.    
