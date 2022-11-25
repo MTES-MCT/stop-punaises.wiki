@@ -45,7 +45,24 @@ Prérequis entreprise :
 - Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
 - Une info "usager contacté" est affiché pour l'entreprise intervenante et les admin
 
-### 2. b. Envoi d'une estimation
+### 2. b. Répondre à un message
+L'usager peut répondre aux messages envoyés par l'entreprise
+
+**User flow**
+1. Accès à la page de suivi depuis le lien dans l'email
+2. Clic sur le lien "En savoir plus" dans le message "Messages avec [nom de l'entreprise]" de la page de suivi
+3. Accès à la page des messages
+4. Saisir le message dans la zone de texte
+5. Cliquer sur "envoyer mon message"
+
+**Conséquences**
+- FO : 
+    - Rafraichissement de la page avec un Success message 
+    - La date du message "Messages avec [nom de l'entreprise]" est mise à jour sur la page de suivi
+- BO: 
+    - Le message est visible pour l'entreprise
+
+### 2. c. Envoi d'une estimation
 
 **User flow**
 1. Accès au nouveau signalement
@@ -61,7 +78,7 @@ Prérequis entreprise :
 - Une info "estimation envoyée" est affichée pour l'entreprise intervenante et les admin
 
 
-### 2. c. Refus d'un signalement
+### 2. d. Refus d'un signalement
 
 **User flow**
 1. Accès au nouveau signalement
