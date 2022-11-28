@@ -58,7 +58,7 @@ Les messages sont composés de :
 | Nouvelle procédure | L'usager entame une nouvelle procédure de traitement professionnel. | Non | L'usager cherche une nouvelle entreprise après une infestation non résolue | Non
 | Aucune entreprise disponible | Toutes les entreprises ont refusé le signalement | Non | Toutes les entreprises refusent le signalement | Non
 
-**NB:** Les événements "Messages avec {entreprise}" et "Estimation {entreprise}" sont mis à jour en fonction des actions effectuées.
+**NB:** Les événements "Messages avec {entreprise}" et "Estimation {entreprise}" sont mis à jour en fonction des actions effectuées.     
 Dans ce cas, la date et le label sont mis à jour, ainsi que leur position dans la liste (en fonction de la date).
 
 ### Onglet Intervention
@@ -121,6 +121,12 @@ Les messages sont composés de :
 | Signalement terminé | L'usager a mis fin à la procédure | Non | L'usager arrête la procédure | Non
 | Signalement transféré |  L'usager opte pour l'auto-traitement suite à une infestation non résolue. | Non | L'usager change de procédure depuis l'intervention pro. | Non
 
+### Onglet "Intervention" 
+N'est affiché que dans le cas d'un transfert depuis une intervention pro vers un auto-traitement.     
+Les infos affichées dans cet onglet sont les mêmes que pour l'intervention pro.     
+
+### Onglet "logement"
+Idem que pour intervention pro
 
 # Vue entreprise
 L'entreprise n'a que la vue sur les signalements à traiter sur son ou ses territoires d'intervention (et pas ceux en auto-traitement).
