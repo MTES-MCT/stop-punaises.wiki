@@ -82,19 +82,22 @@ L'usager peut répondre aux messages envoyés par l'entreprise
 
 **User flow**
 1. Accès au nouveau signalement
-2. Clic sur "refus du signalement"
-3. Saisie du commentaire (raison du refus)
+2. Clic sur "refuser le signalement"
+3. Saisie du commentaire (raison du refus) dans la modale
 4. Clic sur "valider"
 
 **Conséquences**
-- Si d'autres entreprises dispo : 
+- Dans tous les cas : 
     - Pour l'entreprise : le signalement passe à "refusé" et est toujours visible dans le listing
+    - Les actions sur le signalement ne sont plus possible pour l'entreprise
+    - La raison du refus est notée dans le détail des événements du signalement pour l'entreprise et l'admin
+
+- Si d'autres entreprises dispo : 
     - Le statut du signalement ne bouge pas pour les autres entreprises et l'admin
 
 - Si plus d'entreprises dispo : 
     - Email envoyé à l'usager pour le prévenir et lui proposer l'auto-traitement
-    - Pour l'admin : statut du signalement passe à "en cours" en attendant la réponse usager (cf. partie 5)
-    - Pour l'entreprise : le signalement passe à "refusé" et est toujours visible dans le listing
+    - Pour l'admin : statut du signalement passe à "en cours" en attendant la réponse usager
 
 ## 3. Estimation
 Une fois l'estimation envoyée, l'usager peut l'accepter ou la refuser depuis sa page de suivi.
@@ -142,12 +145,17 @@ Une fois l'estimation acceptée et l'intervention faite, l'entreprise en charge 
 **User flow**
 1. Accès au signalement
 3. Clic sur "marquer comme traité"
-4. Saisie des infos du formulaire d'intervention
+4. Accès au formulaire pour remplir l'intervention : 
+   - Même formulaire que la création -> étape 1 déjà préremplie avec les info existantes du signalement
+   - Accès direct à l'étape 2
 5. Clic sur "valider"
 
 **Conséquences**
 - Le signalement passe en statut "traité" pour l'entreprise et l'admin
-- Un success message est affiché
+- retour sur la page du signalement avec success message
+- Un email est envoyé à l'usager
+- Une info "traitement effectué" est ajoutée dans la page de suivi de l'usager + dans le détails des événements du BO
+- La date est le point de départ du décompte des 30j avant le mail "problème résolu ?"
 
 ## 5. Terminer le signalement
 Après un délai, un email de feedback est envoyé aux usagers pour s'assurer qu'ils n'ont plus de problème de punaises dans leur domicile.
