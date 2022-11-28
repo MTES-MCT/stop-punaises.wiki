@@ -1,3 +1,4 @@
+On décrit ici la fiche signalement "historique" soit les données saisies dans le BO par les entreprises.
 La fiche signalement contient toutes les informations d'un signalement et permet à l'utilisateur de les modifier.
 Les informations affichés sont détaillées ci-dessous.
 
