@@ -17,6 +17,7 @@
 * [Connexion et activation](/MTES-MCT/stop-punaises/wiki/Connexion-et-activation)
 * [Listes de signalements](/MTES-MCT/stop-punaises/wiki/listes-de-signalements)
 * [Créer un signalement](/MTES-MCT/stop-punaises/wiki/creation-signalement)
-* [Fiche signalement](/MTES-MCT/stop-punaises/wiki/Fiche-signalement)
+* [Signalement historique](/MTES-MCT/stop-punaises/wiki/Signalement-historique)
+* [Signalement à traiter](/MTES-MCT/stop-punaises/wiki/Signalement-a-traiter)
 * [Gestion des entreprises](/MTES-MCT/stop-punaises/wiki/Gestion-des-entreprises)
 * [Gestion des fiches employés](/MTES-MCT/stop-punaises/wiki/Gestion-des-fiches-employes)
