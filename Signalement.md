@@ -93,6 +93,7 @@ Avoir accepté le signalement
 - L'info estimation est affichée sur la page de suivi usager
 - Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
 - Une info "estimation" est affichée pour l'entreprise intervenante et les admin sur le détails des événements du signalement
+- Le bouton "envoyer une estimation" est désactivé
 
 
 ### 2. e. Refus d'un signalement
