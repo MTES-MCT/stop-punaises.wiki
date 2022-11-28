@@ -174,7 +174,7 @@ Les messages sont composés de :
 | :--- | :--- | :--- | :--- | :--- 
 | Signalement déposé | Le signalement a bien été enregistré sur Stop Punaises. | Non | Signalement enregistré sur la plateforme | Non
 | Signalement refusé | Vous avez refusé le signalement pour le motif suivant : _{commentaire}_. | Non | L'entreprise refuse le signalement | Non
-| {entreprise} a accepté le signalement | L'entreprise a accepté le signalement. | Non | L'entreprise accepte le signalement | Non
+| Signalement accepté | Vous avez accepté le signalement. | Non | L'entreprise accepte le signalement | Non
 | Messages avec l'usager | Vos échanges avec l'usager | Non | Au moins 1 message entre usager et entreprise | En savoir plus -> ouvre l'onglet "Messages"
 | Estimation {entreprise} | Vous avez envoyé une estimation à l'usager. | Label "Estimation acceptée" ou "Estimation refusée" | L'entreprise envoie une estimation à l'usager | En savoir plus -> ouverture de la modale avec les info de l'estimation
 | Intervention faite | Vous avez marqué le signalement comme traité. | Non | L'entreprise a marqué le signalement comme traité. | Non
