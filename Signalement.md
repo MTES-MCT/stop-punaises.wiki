@@ -30,22 +30,37 @@ Prérequis entreprise :
 - Avoir un compte entreprise actif sur la plateforme
 - Avoir le territoire du signalement dans ses territoires d'intervention
 
-### 2. a. Contacter l'usager
+### 2. a. Accepter le signalement
+**User flow**
+1. Accès au nouveau signalement
+3. Clic sur "accepter le signalement"
+
+**Conséquences**
+- Retour sur la page de signalement avec success message
+- Le statut du signalement passe à "en cours"
+- La timeline procédure passe à "Echanges en cours"
+- Les actions estimation & contact sont affichées
+- L'onglet "messages" est affiché
+- Un message "signalement accepté" est ajouté au détail des événements pour l'entreprise & l'admin
+
+### 2. b. Envoyer un message à l'usager
+**Prérequis :** avoir accepté le signalement 
 
 **User flow**
 1. Accès au nouveau signalement
-3. Clic sur "contacter l'usager"
+2. Clic sur "Envoyer un message"
+3. Accès à l'onglet "messages"
 4. Saisie du message (10 caractère minimum)
-5. Clic sur "envoyer"
+5. Clic sur "envoyer le message"
 
 **Conséquences**
-- Le statut du signalement passe à "en cours"
-- Un email est envoyé à l'usager avec un lien vers page de suivi
-- Le message est affiché sur la page de suivi usager
-- Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
-- Une info "usager contacté" est affiché pour l'entreprise intervenante et les admin
+- Retour page signalement -> onglet "messages" avec success message
+- Email envoyé à l'utilisateur
+- Pour l'entreprise et l'admin : dans le détail des événements, le message "Messages avec l'usager" est mis à jour (ou créé si premier message)
+- Pour l'usager : dans le détail des événements, le message "Echanges avec l'entreprise" est mis à jour (ou créé si premier message)
 
-### 2. b. Répondre à un message
+
+### 2. c. Répondre à un message
 L'usager peut répondre aux messages envoyés par l'entreprise
 
 **User flow**
@@ -62,23 +77,25 @@ L'usager peut répondre aux messages envoyés par l'entreprise
 - BO: 
     - Le message est visible pour l'entreprise
 
-### 2. c. Envoi d'une estimation
+### 2. d. Envoyer une estimation
+**Prérequis :**    
+Avoir accepté le signalement 
 
 **User flow**
 1. Accès au nouveau signalement
-3. Clic sur "envoyer une estimation"
-4. Saisie du formulaire (tarif estimé + commentaire)
+2. Clic sur "envoyer une estimation"
+3. Ouverture de la modale
+4. Remplir le formulaire (tarif estimé + commentaire 10 caractères minimum)
 5. Clic sur "valider"
 
 **Conséquences**
-- Le statut du signalement passe à "en cours"
 - Un email est envoyé à l'usager avec un lien vers page de suivi
-- L'estimation est affichée sur la page de suivi usager
+- L'info estimation est affichée sur la page de suivi usager
 - Les autres entreprises peuvent aussi contacter l'usager ou lui envoyer des estimations
-- Une info "estimation envoyée" est affichée pour l'entreprise intervenante et les admin
+- Une info "estimation" est affichée pour l'entreprise intervenante et les admin sur le détails des événements du signalement
 
 
-### 2. d. Refus d'un signalement
+### 2. e. Refus d'un signalement
 
 **User flow**
 1. Accès au nouveau signalement
