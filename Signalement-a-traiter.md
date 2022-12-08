@@ -57,6 +57,7 @@ Les messages sont composés de :
 | Signalement transféré |  Le signalement a bien été transmis aux entreprises labellisées. | Non | L'usager change de procédure depuis l'auto-traitement. | Non
 | Nouvelle procédure | L'usager entame une nouvelle procédure de traitement professionnel. | Non | L'usager cherche une nouvelle entreprise après une infestation non résolue | Non
 | Aucune entreprise disponible | Toutes les entreprises ont refusé le signalement | Non | Toutes les entreprises refusent le signalement | Non
+| Plus d'estimation disponible | L'usager a refusé toutes les estimations des entreprises. | Non | L'usager a refusé toutes les estimations | Non
 
 **NB:** Les événements "Messages avec {entreprise}" et "Estimation {entreprise}" sont mis à jour en fonction des actions effectuées.     
 Dans ce cas, la date et le label sont mis à jour, ainsi que leur position dans la liste (en fonction de la date).
