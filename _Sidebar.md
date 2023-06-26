@@ -22,5 +22,6 @@
 * [Gestion des entreprises](/MTES-MCT/stop-punaises/wiki/Gestion-des-entreprises)
 * [Gestion des fiches employés](/MTES-MCT/stop-punaises/wiki/Gestion-des-fiches-employes)
 
-### Technique
-* 
+### BO - Technique
+* [Ouvrir un nouveau territoire](/MTES-MCT/stop-punaises/wiki/ouvrir-nouveau-territoire)
+* [Import signalements historiques](/MTES-MCT/stop-punaises/wiki/Import-signalements-historiques)
