@@ -26,10 +26,12 @@ Lors l'import en production, mettre à jour la variable d'environnement
 * Certaines adresses contenant des virgules, les fichiers sont exportés en csv en prenant le point-virgule comme délimiteur.
 * Il ne doit pas y avoir de lignes vides dans le fichier, ni avant l'entête, ni après l'entête.
 * La ligne de l'entête ne doit pas contenir - menu déroulant (voir les fichiers déjà nettoyés pour copier-coller la ligne d'entête )
+
 A vérifier dans le fichier avant :
-*     dans la colonne Prix facturé, il faut des entiers, donc enlever les centimes, les HT, les TTC, et tous les caractères
-*     Le nom du biocide sera tronqué à 50 caractères car c'est la longueur du champ en BDD
-*     Vérifier qu'il n'y a pas de retour à la ligne dans un champ, car cela casse le csv (on parse ligne par ligne), c'est parfois le cas notamment dans la colonne Adresse
+* dans la colonne Prix facturé, il faut des entiers, donc enlever les centimes, les HT, les TTC, et tous les caractères
+* Le nom du biocide sera tronqué à 50 caractères car c'est la longueur du champ en BDD
+* Vérifier qu'il n'y a pas de retour à la ligne dans un champ, car cela casse le csv (on parse ligne par ligne), c'est parfois le cas notamment dans la colonne Adresse
+* Remplacer le niveau d'infestation par ce qui précède le tiret (autrement, un adjectif simple ; ex : Faible)
 
 - [ ] Créer un répertoire `data/signalement/signalements_[uuid_entreprise].csv` et déposer le fichier CSV à l'intérieur de ce dossier
 
