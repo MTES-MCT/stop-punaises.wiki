@@ -32,6 +32,7 @@ A vérifier dans le fichier avant :
 * Le nom du biocide sera tronqué à 50 caractères car c'est la longueur du champ en BDD
 * Vérifier qu'il n'y a pas de retour à la ligne dans un champ, car cela casse le csv (on parse ligne par ligne), c'est parfois le cas notamment dans la colonne Adresse
 * Remplacer le niveau d'infestation par ce qui précède le tiret (autrement, un adjectif simple ; ex : Faible)
+* Changer le titre des colonnes pour correspondre à `SignalementImportMapper`
 
 - [ ] Créer un répertoire `data/signalement/signalements_[uuid_entreprise].csv` et déposer le fichier CSV à l'intérieur de ce dossier
 
