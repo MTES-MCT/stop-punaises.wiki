@@ -4,16 +4,17 @@
 Les usagers dispose d'un formulaire pour déposer un signalement concernant une infestation de punaise.
 Les signalements sont ensuite affichés sur le back-office et pourront être traités par les entreprises (contact de l'usager, envoi d'un devis, etc.).
 
-L'usager saisit son code postal sur la homepage.     
-
-*NB : Si le code postal est dans un territoire non ouvert -> [voir le parcours dédié](https://github.com/MTES-MCT/stop-punaises/wiki/Signalement-hors-perimetre)*         
-
 
 ## User flow 
+- L'usager clique sur `Je signale un problème` sur la homepage
+- L'usager clique sur signalement domicile
+- Saisie du code postal puis clic sur bouton suivant*
 - Toutes les questions sont obligatoires, sauf mention contraire
 - On vérifie les réponses à chaque passage à l'étape suivante (clic sur le bouton "Suivant")     
 - Une barre de progression permet à l'usager de connaître son avancement dans le formulaire   
 - Il est possible pour l'usager de revenir en arrière grâce à un lien "retour" en bas de page
+
+*NB : Si le code postal est dans un territoire non ouvert -> [voir le parcours dédié](https://github.com/MTES-MCT/stop-punaises/wiki/Signalement-hors-perimetre)*         
 
 Voir [la maquette](https://xd.adobe.com/view/103ca18f-a36a-4e42-820a-831a2f5a67d1-456f/)
 
@@ -142,3 +143,7 @@ Si auto-traitement :
 - Dans le BO, signalement enregistré avec 
     - le statut "en cours"
     - type "auto-traitement" 
+
+# Déposer un signalement ERP
+
+# Déposer un signalement Transport
