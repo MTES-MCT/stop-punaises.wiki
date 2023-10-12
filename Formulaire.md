@@ -159,6 +159,7 @@ Si auto-traitement :
 ### Conséquences
 - L'usager est redirigé vers une page de validation avec le message : `Votre signalement a bien été enregistré. Nous vous enverrons sous peu un email contenant des conseils pour éviter de ramener des punaises chez vous. Merci d'avoir utilisé Stop Punaises !`
 - Un email est envoyé à l'usager avec en PJ le pdf "Conseils pour éviter l'infestation"
+- Création du signalement dans la liste "ERP & Transport" dans le BO
 
 ## Formulaire
 Titre : Signaler un problème de punaises dans un lieu public 
@@ -196,6 +197,7 @@ Autres indications :
 ### Conséquences
 - L'usager est redirigé vers une page de validation avec le message : `Votre signalement a bien été enregistré. Nous vous enverrons sous peu un email contenant des conseils pour éviter de ramener des punaises chez vous. Merci d'avoir utilisé Stop Punaises !`
 - Un email est envoyé à l'usager avec en PJ le pdf "Conseils pour éviter l'infestation"
+- Création du signalement dans la liste "ERP & Transport" dans le BO
 
 ## Formulaire
 Titre : Signaler un problème de punaises dans les transports en commun 
