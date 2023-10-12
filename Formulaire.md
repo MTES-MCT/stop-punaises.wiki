@@ -146,4 +146,70 @@ Si auto-traitement :
 
 # Déposer un signalement ERP
 
+## User flow
+- L'usager clique sur `Je signale un problème` sur la homepage
+- L'usager clique sur signalement lieu public
+- L'usager accède à un formulaire sur une page unique
+- Une fois les champs remplis, l'usager clique sur le bouton de validation
+
+### Conséquences
+- L'usager est redirigé vers une page de validation avec le message : `Votre signalement a bien été enregistré. Nous vous enverrons sous peu un email contenant des conseils pour éviter de ramener des punaises chez vous. Merci d'avoir utilisé Stop Punaises !`
+- Un email est envoyé à l'usager avec en PJ le pdf "Conseils pour éviter l'infestation"
+
+## Formulaire
+Titre : Signaler un problème de punaises dans un lieu public 
+
+| Question | Obligatoire | Type | Label info
+| :--- | :---: | :--- | :---
+| Date et heure | O | Champ date + champ heure | Quand avez-vous repéré des punaises de lit ?
+| Nom de l'établissement | O | Champ texte | /
+| Adresse de l'établissement | O | Autocomplete adresse | Tapez l'adresse puis sélectionnez-la dans la liste
+| Type d'établissement | O | Bouton radio avec choix : Public / Privé / Je ne sais pas | /
+| Avez-vous prévenu l'établissement ? | O | Bouton radio : Oui / Non | /
+| Photos | N | Upload | Vous avez pris des photos des punaises ? Ajoutez-les en cliquant sur le bouton ci-dessous
+| Nom | O | Champ texte | /
+| Prénom | O | Champ texte | /
+| Adresse email | O | Champ email | /
+
+Autres indications : 
+- Sous le champ adresse, un lien "Afficher tous les champs" est disponible, lorsqu'on clique, cela affiche les champs suivants à renseigner : 
+    - Numéro et voie
+    - Code postal
+    - Commune
+- Les champs du formulaire sont rassemblés en 2 parties
+    - Partie "Signalement" : champs date à photos
+    - Partie "Mes coordonnées" : champs nom, prénom et adresse email 
+- Pour la partie coordonnées, on ajoute le texte suivant avant les champs : `Renseignez vos coordonnées pour recevoir nos conseils pour éviter de ramener des punaises chez vous par email.`
+
 # Déposer un signalement Transport
+
+## User flow
+- L'usager clique sur `Je signale un problème` sur la homepage
+- L'usager clique sur signalement transport
+- L'usager accède à un formulaire sur une page unique
+- Une fois les champs remplis, l'usager clique sur le bouton de validation
+
+### Conséquences
+- L'usager est redirigé vers une page de validation avec le message : `Votre signalement a bien été enregistré. Nous vous enverrons sous peu un email contenant des conseils pour éviter de ramener des punaises chez vous. Merci d'avoir utilisé Stop Punaises !`
+- Un email est envoyé à l'usager avec en PJ le pdf "Conseils pour éviter l'infestation"
+
+## Formulaire
+Titre : Signaler un problème de punaises dans les transports en commun 
+
+| Question | Obligatoire | Type | Label info
+| :--- | :---: | :--- | :---
+| Date et heure | O | Champ date + champ heure | Quand avez-vous repéré des punaises de lit ?
+| Commune | O | Autocomplete sur nom de commune ou CP. Placeholder: commune ou code postal | Pour les voyages en train, renseignez la commune de départ.
+| Type de transport | O | Liste déroulante avec choix : Métro / Tramway / Train / Autre | /
+| Numéro de ligne | O | Champ texte | Pour les voyages en train, renseignez le numéro du train
+| Avez-vous prévenu la compagnie de transport ? | O | Bouton radio : Oui / Non | /
+| Photos | N | Upload | Vous avez pris des photos des punaises ? Ajoutez-les en cliquant sur le bouton ci-dessous
+| Nom | O | Champ texte | /
+| Prénom | O | Champ texte | /
+| Adresse email | O | Champ email | /
+
+Autres indications : 
+- Les champs du formulaire sont rassemblés en 2 parties
+    - Partie "Signalement" : champs date à photos
+    - Partie "Mes coordonnées" : champs nom, prénom et adresse email 
+- Pour la partie coordonnées, on ajoute le texte suivant avant les champs : `Renseignez vos coordonnées pour recevoir nos conseils pour éviter de ramener des punaises chez vous par email.`
