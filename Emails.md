@@ -18,6 +18,7 @@ Après le dépôt de signalement sur la plateforme, différents emails sont envo
 | **Accusé réception** | Dépôt du signalement après le choix "prise en charge pro" par l'usager | Lien vers page de suivi usager |
 | **Envoi protocole auto-traitement** | Dépôt du signalement après le choix "auto-traitement" par l'usager | Lien vers page de suivi usager |
 | **Signalement hors périmètre** | Dépôt d'un signalement hors périmètre (territoire non ouvert) | Même email que pour l'auto-traitement
+| **Signalement ERP / Transport** | Dépôt d'un signalement transport ou ERP (tous territoires) | Bouton pour télécharger le pdf "conseils pour éviter l'infestation"
 | **Nouvelle estimation** | Une entreprise envoie un devis | Lien vers page de suivi usager
 | **Nouveau message** | Une entreprise contacte l'usager | Lien vers page de suivi usager
 | **Traitement effectué** | L'entreprise a marqué l'intervention comme terminée | Lien vers page de suivi usager
