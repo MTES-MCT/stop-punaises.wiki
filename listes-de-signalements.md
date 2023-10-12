@@ -6,6 +6,7 @@ Il existe plusieurs listes de signalements, en fonction du rôle et avec des inf
 | Données historiques | Les signalements saisis par les entreprises depuis le BO sur des interventions antérieures | Ses données | Données de toutes les entreprises
 | Signalement usagers | Les signalements saisis depuis le FO par les usagers. | Signalements à traiter sur ses territoires d'intervention | Signalement à traiter + auto-traitement sur tous les territoires
 | Signalement hors périmètre | Les signalements déposés sur les territoires non ouvert | Pas d'accès | Tous les signalements
+| Signalements ERP & transport | Les signalements sur les ERP et transport, tous territoires | Pas d'accès | Tous les signalements
 
 
 ## Données historiques
@@ -198,3 +199,40 @@ Dans le tableau, les info suivantes sont dispo (on peut les trier en cliquant su
 ### Actions
 - Afficher : dans une modale
 - Archiver
+
+## Signalements ERP et transports
+
+La liste des signalements ERP et transport est disponible uniquement pour l'admin. Elle regroupe tous les signalements déposés pour les problèmes dans les lieux publics et transports, tous territoires confondus.
+
+
+Titre de  la page : **Signalements ERP et transports**
+
+### Accès :
+- En cliquant sur l'item "ERP & Transports" dans le menu
+- En cliquant sur le widget dans le dashboard
+
+### Recherche
+Ci-dessous la liste des champs de recherche disponible.
+- Recherche sur le CP
+- Recherche sur le territoire -> liste déroulante avec choix unique
+- Date de dépôt -> date picker
+- Type -> liste déroulante : ERP / Transports / Tous
+
+### Résultats (tableau)
+Concernant les résultats de recherche, on affiche :
+- Nombre de résultats trouvés
+- Résultats sous forme de tableau classés par ID (dernier créé en premier)
+- 20 résultats par page puis pagination
+
+Dans le tableau, les info suivantes sont dispo (on peut les trier en cliquant sur l'en-tête)
+- ID
+- Date de création du signalement
+- Type : ERP ou Transport
+- Nom : 
+    - Si ERP : le nom de l'établissement
+    - Si Transport : le type (métro / tram / train / autre)
+- Commune : CP + nom de commune
+- Territoire : numéro de département
+
+### Actions
+- Afficher : dans une modale -> on affiche les éléments renseignés dans le formulaire
