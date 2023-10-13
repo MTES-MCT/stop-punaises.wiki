@@ -206,7 +206,7 @@ Titre : Signaler un problème de punaises dans les transports en commun
 | :--- | :---: | :--- | :---
 | Date et heure | O | Champ date + champ heure | Quand avez-vous repéré des punaises de lit ?
 | Commune | O | Autocomplete sur nom de commune ou CP. Placeholder: commune ou code postal | Pour les voyages en train, renseignez la commune de départ.
-| Type de transport | O | Liste déroulante avec choix : Métro / Tramway / Train / Autre | /
+| Type de transport | O | Liste déroulante avec choix : Bus / Métro / Tramway / Train / Autre | /
 | Numéro de ligne | O | Champ texte | Pour les voyages en train, renseignez le numéro du train
 | Avez-vous prévenu la compagnie de transport ? | O | Bouton radio : Oui / Non | /
 | Photos | N | Upload | Vous avez pris des photos des punaises ? Ajoutez-les en cliquant sur le bouton ci-dessous
