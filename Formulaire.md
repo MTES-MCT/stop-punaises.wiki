@@ -175,6 +175,7 @@ Titre : Signaler un problème de punaises dans un lieu public
 | Nom | O | Champ texte | /
 | Prénom | O | Champ texte | /
 | Adresse email | O | Champ email | /
+| Message | N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 
 Autres indications : 
 - Sous le champ adresse, un lien "Afficher tous les champs" est disponible, lorsqu'on clique, cela affiche les champs suivants à renseigner : 
@@ -213,6 +214,7 @@ Titre : Signaler un problème de punaises dans les transports en commun
 | Nom | O | Champ texte | /
 | Prénom | O | Champ texte | /
 | Adresse email | O | Champ email | /
+| Message | N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 
 Autres indications : 
 - Les champs du formulaire sont rassemblés en 2 parties
