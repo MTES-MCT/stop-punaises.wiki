@@ -166,7 +166,8 @@ Titre : Signaler un problème de punaises dans un lieu public
 
 | Question | Obligatoire | Type | Label info
 | :--- | :---: | :--- | :---
-| Date et heure | O | Champ date + champ heure | Quand avez-vous repéré des punaises de lit ?
+| Date | O | Champ date | /
+| Heure | O | Champ heure | /
 | Nom de l'établissement | O | Champ texte | /
 | Adresse de l'établissement | O | Autocomplete adresse | Tapez l'adresse puis sélectionnez-la dans la liste
 | Type d'établissement | O | Bouton radio avec choix : Public / Privé / Je ne sais pas | /
@@ -207,7 +208,8 @@ Titre : Signaler un problème de punaises dans les transports en commun
 
 | Question | Obligatoire | Type | Label info
 | :--- | :---: | :--- | :---
-| Date et heure | O | Champ date + champ heure | Quand avez-vous repéré des punaises de lit ?
+| Date | O | Champ date | /
+| Heure | O | Champ heure | /
 | Commune | O | Autocomplete sur nom de commune ou CP. Placeholder: commune ou code postal | Indiquer le nom de la commune où vous avez pris le transport. Pour les voyages en train, renseignez la commune de départ.
 | Type de transport | O | Liste déroulante avec choix : Bus / Métro / Tramway / Train / Autre | /
 | Numéro de ligne | O | Champ texte | Pour les voyages en train, renseignez le numéro du train
