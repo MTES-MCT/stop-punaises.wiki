@@ -172,18 +172,20 @@ Titre : Signaler un problème de punaises dans un lieu public
 | Type d'établissement | O | Bouton radio avec choix : Public / Privé / Je ne sais pas | /
 | Avez-vous prévenu l'établissement ? | O | Bouton radio : Oui / Non | /
 | Photos | N | Upload | Vous avez pris des photos des punaises ? Ajoutez-les en cliquant sur le bouton ci-dessous
+| Autres informations| N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 | Nom | O | Champ texte | /
 | Prénom | O | Champ texte | /
 | Adresse email | O | Champ email | /
-| Message | N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 
 Autres indications : 
 - Sous le champ adresse, un lien "Afficher tous les champs" est disponible, lorsqu'on clique, cela affiche les champs suivants à renseigner : 
     - Numéro et voie
     - Code postal
     - Commune
-- Les champs du formulaire sont rassemblés en 2 parties
-    - Partie "Signalement" : champs date à photos
+- Les champs du formulaire sont rassemblés en plusieurs parties
+    - Partie "Date et heure" : champs date et heure
+    - Partie "L'établissement" : champs nom de l'établissement à "avez vous prévenu l'établissement"
+    - Partie "Informations complémentaires" : champs photo et autres infos
     - Partie "Mes coordonnées" : champs nom, prénom et adresse email 
 - Pour la partie coordonnées, on ajoute le texte suivant avant les champs : `Renseignez vos coordonnées pour recevoir nos conseils pour éviter de ramener des punaises chez vous par email.`
 
@@ -211,13 +213,15 @@ Titre : Signaler un problème de punaises dans les transports en commun
 | Numéro de ligne | O | Champ texte | Pour les voyages en train, renseignez le numéro du train
 | Avez-vous prévenu la compagnie de transport ? | O | Bouton radio : Oui / Non | /
 | Photos | N | Upload | Vous avez pris des photos des punaises ? Ajoutez-les en cliquant sur le bouton ci-dessous
+| Autres informations| N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 | Nom | O | Champ texte | /
 | Prénom | O | Champ texte | /
 | Adresse email | O | Champ email | /
-| Message | N | Text area | Ajoutez les informations que vous jugez utiles à votre signalement (500 caractères maximum)
 
 Autres indications : 
-- Les champs du formulaire sont rassemblés en 2 parties
-    - Partie "Signalement" : champs date à photos
+- Les champs du formulaire sont rassemblés en plusieurs parties
+    - Partie "Date et heure" : champs date et heure
+    - Partie "L'établissement" : champs comune à "avez vous prévenu la compagnie de transport ?"
+    - Partie "Informations complémentaires" : champs photo et autres infos
     - Partie "Mes coordonnées" : champs nom, prénom et adresse email 
 - Pour la partie coordonnées, on ajoute le texte suivant avant les champs : `Renseignez vos coordonnées pour recevoir nos conseils pour éviter de ramener des punaises chez vous par email.`
