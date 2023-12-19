@@ -13,6 +13,12 @@ Une fois les territoires ouverts (suite à une migration symfony), exécuter la 
 
 ```
 
+Une fois le déploiement terminé
+
+```bash
+scalingo -a stop-punaises-staging run php bin/console doctrine:migrations:execute DoctrineMigrations\\\Version... --up
+```
+
 ## Pré-réquis
 
 ### AWS client S3
@@ -107,6 +113,18 @@ Depuis un terminal, exécuter la commande d'import en passant par la CLI Scaling
 ```bash
 # scalingo -a [nom_application] run php bin/console app:import-compte-utilisateur --file-version=2
 ```
+
+## Vérifications
+### Ouverture de territoire
+Saisissez le code postal d'un territoire fraichement ouvert
+
+https://stop-punaises.beta.gouv.fr/signalement/logement
+
+![image](https://github.com/MTES-MCT/stop-punaises/assets/5757116/17aba6fb-5150-4332-9ed1-2d9acd1ba036)
+
+### Création de comptes
+Se connecter en tant qu'admin et aller sur la liste des entreprises
+https://stop-punaises.beta.gouv.fr/bo/entreprises
 
 ## Pour plus d'informations
 Vous pouvez consulter les PR(s) suivantes
