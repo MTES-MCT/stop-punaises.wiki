@@ -13,7 +13,7 @@ Une fois les territoires ouverts (suite à une migration symfony), exécuter la 
 
 ```
 
-Une fois le déploiement terminé
+Une fois le déploiement terminé (UNIQUEMENT SUR STAGING)
 
 ```bash
 scalingo -a stop-punaises-staging run php bin/console doctrine:migrations:execute DoctrineMigrations\\\Version... --up
