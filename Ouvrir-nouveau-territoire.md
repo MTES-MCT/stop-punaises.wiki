@@ -1,0 +1,78 @@
+L'ouverture d'un territoire sur la plateforme Stop punaises nécessite un import des comptes d'entreprises disponible sur le drive
+
+## Pré-réquis
+Il faut lister les fichiers csv des comptes entreprises pour définir le prochain numéro de version
+
+Remplacer `S3_BUCKET` par la valeur de la variable d'environnement.
+ 
+*Exécuter la commande suivante* 
+```bash
+~/workspace/stop-punaises$ aws s3 ls s3://[S3_BUCKET]/csv/entreprises-utilisateurs
+```
+*Résultat de la commande*
+Le prochain fichier sera donc **entreprises-utilisateurs-2.csv**
+```bash
+2023-12-13 10:06:10      12609 entreprises-utilisateurs-1.csv
+2023-12-13 09:44:05      15141 entreprises-utilisateurs.csv
+```
+
+## Téléchargement de la grille
+* Télécharger la liste des comptes depuis le google sheet au format CSV et déposer le fichier sur le dossier de votre projet stop-punaises `data/entreprises-utilisateurs-[numero_version]`
+
+> Exemple: data/grid-affectation/entreprises-utilisateurs-2.csv (2 correspond au numero de version)
+
+## Vérification du CSV
+Les colonnes suivantes doivent être présentes dans le CSV
+| Nom des colonnes |
+|-----------|
+| Entreprise   |
+| telephone   |
+| Adresse email du gestionnaire   |
+| Siret   |
+| Departement activité entreprise   |
+| Label   |
+
+## Téléversement de la grille
+
+Exécuter la commande suivante depuis un terminal
+
+```bash
+aws s3 cp data/entreprises-utilisateurs-2.csv s3://[S3_BUCKET]/csv/
+```
+
+## Import de la grille d'affectation en local 
+Pou rappel, l'environnement local doit avoir les valeurs de l'environnement de dev du bucket sinon le fichier sera introuvable
+
+## Exécuter la commande d'import
+
+### Environnement local (Test de la grille en local)
+La commande va créer les comptes entreprises ou/et ajouter un ou plusieurs territoires d'intervention à un compte déjà existant puis envoyer les mails d'activation de compte. Le lien est valable 1 heure.
+
+
+*Commande*
+```bash
+$ make console app="import-compte-utilisateur 2" 
+```
+*Résulat*
+```bash
+ 128/128 [============================] 100%
+                                                                                                                        
+ [OK]  0 entreprise(s) updated.                                                                                         
+                                                                                                                        
+
+                                                                                                                        
+ [OK]  127 entreprise(s) created.                                                                                       
+                                                                                                                        
+
+                                                                                                                        
+ [OK]  0 entreprise(s) already exists.                                                                                  
+                                                                                                                        
+```
+
+### Environnement scalingo
+Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
+
+```bash
+# scalingo -a [nom_application] run php bin/console app:import-compte-utilisateur --file-version=2
+```
+
