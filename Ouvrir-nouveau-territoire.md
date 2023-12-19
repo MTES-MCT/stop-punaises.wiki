@@ -3,7 +3,7 @@ L'ouverture d'un territoire sur la plateforme Stop punaises nécessite un import
 Une fois les territoires ouverts (suite à une migration symfony), exécuter la commande d'import sur l'environnement staging puis de production
 
 > [!IMPORTANT]  
-> Sur staging, il faudra jouer la migration à la main car la base est vidé à chaque déploiement
+> Sur STAGING, il faudra jouer la migration à la main car la base est vidé à chaque déploiement
 
 ```php
   public function up(Schema $schema): void
