@@ -76,7 +76,7 @@ La commande va créer les comptes entreprises ou/et ajouter un ou plusieurs terr
 
 *Commande*
 ```bash
-$ make console app="import-compte-utilisateur 2" 
+$ make console app="import-compte-utilisateur --file-version=2" 
 ```
 *Résulat*
 ```bash
