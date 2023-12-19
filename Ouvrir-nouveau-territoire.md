@@ -26,7 +26,7 @@ aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
 
 
 ### Vérification version du fichier d'import
-Il faut lister les fichiers csv des comptes entreprises pour définir le prochain numéro de version
+Il faut lister les fichiers d'import csv pour définir le prochain numéro de version du fichier d'import
 
 Remplacer `S3_BUCKET` par la valeur de la variable d'environnement.
  
@@ -35,7 +35,9 @@ Remplacer `S3_BUCKET` par la valeur de la variable d'environnement.
 ~/workspace/stop-punaises$ aws s3 ls s3://[S3_BUCKET]/csv/entreprises-utilisateurs
 ```
 *Résultat de la commande*
-Le prochain fichier sera donc **entreprises-utilisateurs-2.csv**
+
+Il existe 2 fichiers dont le dernier est suffixé par 1 donc le prochain fichier sera suffixé par 2 et nommé comme ceci **entreprises-utilisateurs-2.csv**
+
 ```bash
 2023-12-13 10:06:10      12609 entreprises-utilisateurs-1.csv
 2023-12-13 09:44:05      15141 entreprises-utilisateurs.csv
@@ -93,6 +95,11 @@ $ make console app="import-compte-utilisateur --file-version=2"
  [OK]  0 entreprise(s) already exists.                                                                                  
                                                                                                                         
 ```
+> [!IMPORTANT]  
+> S'il existe des erreurs, remonter les sur le channel #stop-punaises.
+>
+> **Pousser le fichier corrigé sur le bucket en conservant le même numéro de version, seul les nouveaux comptes seront crées** 
+
 
 ### Environnement scalingo
 Depuis un terminal, exécuter la commande d'import en passant par la CLI Scalingo
