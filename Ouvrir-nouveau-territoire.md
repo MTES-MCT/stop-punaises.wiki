@@ -12,7 +12,7 @@ Une fois les territoires ouverts (suite à une migration symfony), exécuter la 
         $this->skipIf(!$territoires, 'Territoire table does not exist yet, please execute migration manually');
 
 ```
- 
+
 ## Pré-réquis
 
 ### AWS client S3
@@ -101,3 +101,8 @@ Depuis un terminal, exécuter la commande d'import en passant par la CLI Scaling
 # scalingo -a [nom_application] run php bin/console app:import-compte-utilisateur --file-version=2
 ```
 
+## Pour plus d'informations
+Vous pouvez consulter les PR(s) suivantes
+* https://github.com/MTES-MCT/stop-punaises/pull/465
+
+* https://github.com/MTES-MCT/stop-punaises/pull/525
