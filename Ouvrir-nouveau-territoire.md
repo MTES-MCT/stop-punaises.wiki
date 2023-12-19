@@ -122,7 +122,7 @@ https://stop-punaises.beta.gouv.fr/signalement/logement
 
 ![image](https://github.com/MTES-MCT/stop-punaises/assets/5757116/17aba6fb-5150-4332-9ed1-2d9acd1ba036)
 
-### Création de comptes
+### Création des comptes enteprises
 Se connecter en tant qu'admin et aller sur la liste des entreprises
 https://stop-punaises.beta.gouv.fr/bo/entreprises
 
