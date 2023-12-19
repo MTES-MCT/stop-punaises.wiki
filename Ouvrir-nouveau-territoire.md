@@ -1,6 +1,18 @@
 L'ouverture d'un territoire sur la plateforme Stop punaises nécessite un import des comptes d'entreprises disponible sur le drive
 
 ## Pré-réquis
+
+### AWS client S3
+Vérfier que le client aws S3 est bien installé
+
+```bash
+$ aws --version
+aws-cli/1.25.61 Python/3.8.16 Linux/5.15.0-56-generic botocore/1.27.60
+```
+[Documention installation AWS CLI](https://docs.ovh.com/fr/storage/object-storage/s3/getting-started-with-object-storage/)
+
+
+### Vérification version du fichier d'import
 Il faut lister les fichiers csv des comptes entreprises pour définir le prochain numéro de version
 
 Remplacer `S3_BUCKET` par la valeur de la variable d'environnement.
