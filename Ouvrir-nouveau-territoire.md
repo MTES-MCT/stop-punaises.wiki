@@ -1,5 +1,18 @@
-L'ouverture d'un territoire sur la plateforme Stop punaises nécessite un import des comptes d'entreprises disponible sur le drive
+L'ouverture d'un territoire sur la plateforme Stop punaises nécessite un import des comptes d'entreprises disponible sur le drive. 
 
+Une fois les territoires ouverts (suite à une migration symfony), exécuter la commande d'import sur l'environnement staging puis de production
+
+> [!IMPORTANT]  
+> Sur staging, il faudra jouer la migration à la main car la base est vidé à chaque déploiement
+
+```php
+  public function up(Schema $schema): void
+    {
+        $territoires = $this->connection->fetchAssociative('SELECT * FROM territoire');
+        $this->skipIf(!$territoires, 'Territoire table does not exist yet, please execute migration manually');
+
+```
+ 
 ## Pré-réquis
 
 ### AWS client S3
